@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AB_Pegasus.label>aether pegasus</AB_Pegasus.label>
+  <AB_Unicorn.label>lumen unicorn</AB_Unicorn.label>
+  <AB_Griffin.label>skybound griffin</AB_Griffin.label>
+  <AB_Hippogriff.label>aether hippogriff</AB_Hippogriff.label>
+  <AB_Kirin.label>qilin / kirin</AB_Kirin.label>
+  <AB_Simurgh.label>aether simurgh</AB_Simurgh.label>
+  <AB_SleipnirColt.label>riftstrider steed</AB_SleipnirColt.label>
+  <AB_StarFox.label>celestial kitsune</AB_StarFox.label>
+  <AB_Alkonost.label>dawn alkonost</AB_Alkonost.label>
+  <AB_AetherManta.label>cloud manta</AB_AetherManta.label>
+  <AB_LeshyStag.label>anima leshy-stag</AB_LeshyStag.label>
+  <AB_Jackalope.label>aether jackalope</AB_Jackalope.label>
+  <AB_Phoenix.label>anima phoenix</AB_Phoenix.label>
+  <AB_Sphinx.label>sun-anima sphinx</AB_Sphinx.label>
+  <AB_DryadBoar.label>briarback boar</AB_DryadBoar.label>
+  <AB_MandrakeHound.label>mandragora hound</AB_MandrakeHound.label>
+  <AB_TurtleIsland.label>grove tortoise</AB_TurtleIsland.label>
+  <AB_SirinOwl.label>anima owlbear</AB_SirinOwl.label>
+  <AB_MoonHare.label>jade moon-hare</AB_MoonHare.label>
+  <AB_SelkieSeal.label>tide selkie-otter</AB_SelkieSeal.label>
+  <AB_Wyvern.label>wild wyvern</AB_Wyvern.label>
+  <AB_Drake.label>ember drake</AB_Drake.label>
+  <AB_FrostWyrm.label>frost lindworm</AB_FrostWyrm.label>
+  <AB_Chimera.label>wild chimera</AB_Chimera.label>
+  <AB_Manticore.label>wild manticore</AB_Manticore.label>
+  <AB_Basilisk.label>stone basilisk</AB_Basilisk.label>
+  <AB_Cockatrice.label>wild cockatrice</AB_Cockatrice.label>
+  <AB_Thunderbird.label>aether thunderbird</AB_Thunderbird.label>
+  <AB_Hydra.label>aether hydra</AB_Hydra.label>
+  <AB_Roc.label>giant roc</AB_Roc.label>
+  <AB_Hellhound.label>necrotic hellhound</AB_Hellhound.label>
+  <AB_BarrowBear.label>barrow-bear</AB_BarrowBear.label>
+  <AB_CarrionBeetle.label>necrotic carrion beetle</AB_CarrionBeetle.label>
+  <AB_BoneStalker.label>hollow wendigo</AB_BoneStalker.label>
+  <AB_PlagueRaven.label>plague raven</AB_PlagueRaven.label>
+  <AB_GraveHyena.label>ghoul hyena</AB_GraveHyena.label>
+  <AB_MireKelpie.label>drowned kelpie</AB_MireKelpie.label>
+  <AB_Chupacabra.label>blood chupacabra</AB_Chupacabra.label>
+  <AB_BansheeMoth.label>banshee death-moth</AB_BansheeMoth.label>
+  <AB_CryptCentipede.label>crypt scolopendra</AB_CryptCentipede.label>
+  <AB_VoidStalker.label>void displacer</AB_VoidStalker.label>
+  <AB_BeholderKin.label>void eye-beast</AB_BeholderKin.label>
+  <AB_MimicCrab.label>rift mimic</AB_MimicCrab.label>
+  <AB_NullSerpent.label>null serpent</AB_NullSerpent.label>
+  <AB_RiftMantis.label>phase mantis</AB_RiftMantis.label>
+  <AB_AstralJelly.label>void jelly</AB_AstralJelly.label>
+  <AB_StarHound.label>void angle-hound</AB_StarHound.label>
+  <AB_ShoggothSlime.label>abyssal ooze</AB_ShoggothSlime.label>
+  <AB_WhisperSpider.label>void weaver</AB_WhisperSpider.label>
+  <AB_UmbralDrake.label>void dragonet</AB_UmbralDrake.label>
+</LanguageData>

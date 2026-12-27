@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>TM_AB_ParasiteBroodHD</defName>
+    <label>parasite brood</label>
+    <description>Dormant eggs laid inside flesh by a necrotic or void parasite.</description>
+    <isBad>true</isBad>
+  </HediffDef>
+</Defs>

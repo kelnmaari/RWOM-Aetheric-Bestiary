@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Aetheric Bestiary</name>
+  <author>HUGINN (RWoM original author: Torann)</author>
+  <packageId>huginn.rwom.aethericbestiary</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.2.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+    <li>huginn.rwom.aethertrade</li>
+    <li>ludeon.rimworld.odyssey</li>
+  </loadAfter>
+  <description>[b]RWoM: Aetheric Bestiary[/b] adds 50 mythic and fantasy creatures across all 5 Aether affinities (Pure, Anima, Wild, Necrotic, Void) with vanilla-RimWorld-style sprites, natural biome spawning, diverse reproduction modes, lootable parts, a 1x1 Bestiary podium linked to the internal RWoM Wiki, and optional guild contract integration with [b]RWoM: Aether Trade &amp; Guilds[/b].
+
+[list]
+[*][b]50 Mythic Creatures[/b]: Pegasus, Unicorn, Griffin, Qilin, Simurgh, Sleipnir-kin, Phoenix, Sphinx, Leshy-Stag, Grove Tortoise, Wyvern, Frost Lindworm, Chimera, Manticore, Hydra, Roc, Barrow-Bear, Carrion Beetle, Wendigo, Void Displacer, Eye-Beast, Mimic, Null Serpent, Void Dragonet, and more.
+[*][b]Vanilla Biome Spawning + Modded Fallback[/b]: spawns in herds/packs via RimWorld's native wildBiomes system across Core &amp; Odyssey biomes, with automatic temperature/rainfall/swamp/underground fallback for modded biomes.
+[*][b]Diverse Reproduction[/b]: live birth (21), egg-laying (19, including Phoenix ash-egg rebirth), corpse parasites laying eggs in fresh corpses (5), budding/fission (4), and spore pods (1).
+[*][b]Drops &amp; Crafting[/b]: Aetheric meats, hides/scales/chitin with Arcane Resistance, heavy Aether bones (large/colossal), fertilized eggs, and rare guild trophies.
+[*][b]Bestiary Podium (1x1)[/b]: inspect every creature, its exact drops, dynamic "Used For" recipes/uses, biome weights, and jump straight into the RWoM Grimoire Wiki.
+[/list]
+Languages: Chinese (Simplified), English, Japanese, Portuguese, Portuguese (Brazilian), Russian, Spanish, Turkish, Ukrainian.</description>
+</ModMetaData>

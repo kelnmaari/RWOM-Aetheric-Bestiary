@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_BestiaryStand.label>atril del bestiario etéreo</TM_AB_BestiaryStand.label>
+  <TM_AB_BestiaryStand.description>Un atril compacto 1x1 que cataloga las 50 criaturas etéreas, su botín, usos en fabricación y contratos de gremio, reproducción y enlaces a la Wiki del Grimorio RWoM.</TM_AB_BestiaryStand.description>
+  <TM_AB_Meat_Pure.label>carne de éter puro</TM_AB_Meat_Pure.label>
+  <TM_AB_Meat_Pure.description>Carne ligera y reluciente de criaturas impregnadas de Éter Puro.</TM_AB_Meat_Pure.description>
+  <TM_AB_Meat_Anima.label>carne de ánima</TM_AB_Meat_Anima.label>
+  <TM_AB_Meat_Anima.description>Carne revitalizante de criaturas del bosque y espíritus vitales.</TM_AB_Meat_Anima.description>
+  <TM_AB_Meat_Wild.label>carne de bestia salvaje</TM_AB_Meat_Wild.label>
+  <TM_AB_Meat_Wild.description>Carne densa y sabrosa de bestias tormentosas y dracónidos.</TM_AB_Meat_Wild.description>
+  <TM_AB_Meat_Necrotic.label>carne necrótica</TM_AB_Meat_Necrotic.label>
+  <TM_AB_Meat_Necrotic.description>Carne oscura y acre de bestias necróticas. Conviene cocinarla bien.</TM_AB_Meat_Necrotic.description>
+  <TM_AB_Meat_Void.label>carne del vacío</TM_AB_Meat_Void.label>
+  <TM_AB_Meat_Void.description>Carne fría y tenuemente brillante de aberraciones del Vacío.</TM_AB_Meat_Void.description>
+  <TM_AB_Hide_Pure.label>piel de éter puro</TM_AB_Hide_Pure.label>
+  <TM_AB_Hide_Pure.description>Piel clara y sedosa impregnada de Éter Puro.</TM_AB_Hide_Pure.description>
+  <TM_AB_Hide_Anima.label>piel de ánima</TM_AB_Hide_Anima.label>
+  <TM_AB_Hide_Anima.description>Piel flexible de tono vivo, muy apreciada por druidas y guardianes.</TM_AB_Hide_Anima.description>
+  <TM_AB_Hide_Wild_Scales.label>escamas de sierpe salvaje</TM_AB_Hide_Wild_Scales.label>
+  <TM_AB_Hide_Wild_Scales.description>Escamas resistentes superpuestas de dragones, dracos e hidras.</TM_AB_Hide_Wild_Scales.description>
+  <TM_AB_Hide_Necrotic_Chitin.label>quitina necrótica</TM_AB_Hide_Necrotic_Chitin.label>
+  <TM_AB_Hide_Necrotic_Chitin.description>Quitina oscura y rígida de insectos de tumba y bestias no muertas.</TM_AB_Hide_Necrotic_Chitin.description>
+  <TM_AB_Hide_Void_Scales.label>escamas del vacío</TM_AB_Hide_Void_Scales.label>
+  <TM_AB_Hide_Void_Scales.description>Escamas oscuras que absorben la luz, de horrores y draconidos del Vacío.</TM_AB_Hide_Void_Scales.description>
+  <TM_AB_AetherBone.label>hueso etéreo pesado</TM_AB_AetherBone.label>
+  <TM_AB_AetherBone.description>Hueso denso de bestias míticas grandes o colosales.</TM_AB_AetherBone.description>
+  <TM_AB_Trophy_Pure.label>cresta de éter puro</TM_AB_Trophy_Pure.label>
+  <TM_AB_Trophy_Pure.description>Pluma radiante, perla o cresta de una criatura de Éter Puro.</TM_AB_Trophy_Pure.description>
+  <TM_AB_Trophy_Anima.label>fragmento de duramen de ánima</TM_AB_Trophy_Anima.label>
+  <TM_AB_Trophy_Anima.description>Reliquia botánica o espiritual viva obtenida de bestias de Ánima.</TM_AB_Trophy_Anima.description>
+  <TM_AB_Trophy_Wild.label>glándula de tempestad salvaje</TM_AB_Trophy_Wild.label>
+  <TM_AB_Trophy_Wild.description>Colmillo, púa o glándula venenosa volátil de un monstruo Salvaje.</TM_AB_Trophy_Wild.description>
+  <TM_AB_Trophy_Necrotic.label>reliquia funeraria</TM_AB_Trophy_Necrotic.label>
+  <TM_AB_Trophy_Necrotic.description>Cuenta, icor o resina maldita valorada por nigromantes y gremios.</TM_AB_Trophy_Necrotic.description>
+  <TM_AB_Trophy_Void.label>núcleo anómalo del vacío</TM_AB_Trophy_Void.label>
+  <TM_AB_Trophy_Void.description>Fragmento cambiante arrancado de una entidad del Vacío.</TM_AB_Trophy_Void.description>
+  <TM_AB_UnicornHorn.label>cuerno de unicornio</TM_AB_UnicornHorn.label>
+  <TM_AB_UnicornHorn.description>Un cuerno nacarado en espiral que irradia Éter Puro calmante.</TM_AB_UnicornHorn.description>
+  <TM_AB_PhoenixAsh.label>frasco de ceniza de fénix</TM_AB_PhoenixAsh.label>
+  <TM_AB_PhoenixAsh.description>Ceniza cálida carmesí dorada de un Fénix de Ánima.</TM_AB_PhoenixAsh.description>
+  <TM_AB_HydraBlood.label>frasco de sangre de hidra</TM_AB_HydraBlood.label>
+  <TM_AB_HydraBlood.description>Icor regenerativo potente buscado por alquimistas y gremios.</TM_AB_HydraBlood.description>
+  <TM_AB_VoidSilk.label>seda del vacío</TM_AB_VoidSilk.label>
+  <TM_AB_VoidSilk.description>Seda ingrávida salpicada de estrellas hilada por una Tejedora del Vacío.</TM_AB_VoidSilk.description>
+  <TM_AB_DragonHeart.label>corazón de dragón del eclipse</TM_AB_DragonHeart.label>
+  <TM_AB_DragonHeart.description>Un corazón frío y resonante tomado de un Draconido del Vacío.</TM_AB_DragonHeart.description>
+  <TM_AB_MandrakePod.label>vaina de esporas de mandrágora</TM_AB_MandrakePod.label>
+  <TM_AB_MandrakePod.description>Brota en un Sabueso de Mandrágora sobre suelo fértil.</TM_AB_MandrakePod.description>
+  <TM_AB_Egg_AB_Griffin.label>huevo de grifo celeste (fert.)</TM_AB_Egg_AB_Griffin.label>
+  <TM_AB_Egg_AB_Griffin.description>Huevo fertilizado de grifo celeste. Se incuba en una cría.</TM_AB_Egg_AB_Griffin.description>
+  <TM_AB_Egg_AB_Hippogriff.label>huevo de hipogrifo etéreo (fert.)</TM_AB_Egg_AB_Hippogriff.label>
+  <TM_AB_Egg_AB_Hippogriff.description>Huevo fertilizado de hipogrifo etéreo. Se incuba en una cría.</TM_AB_Egg_AB_Hippogriff.description>
+  <TM_AB_Egg_AB_Simurgh.label>huevo de simurgh etéreo (fert.)</TM_AB_Egg_AB_Simurgh.label>
+  <TM_AB_Egg_AB_Simurgh.description>Huevo fertilizado de simurgh etéreo. Se incuba en una cría.</TM_AB_Egg_AB_Simurgh.description>
+  <TM_AB_Egg_AB_Alkonost.label>huevo de alkonost del alba (fert.)</TM_AB_Egg_AB_Alkonost.label>
+  <TM_AB_Egg_AB_Alkonost.description>Huevo fertilizado de alkonost del alba. Se incuba en una cría.</TM_AB_Egg_AB_Alkonost.description>
+  <TM_AB_Egg_AB_Phoenix.label>huevo de fénix de ánima (fert.)</TM_AB_Egg_AB_Phoenix.label>
+  <TM_AB_Egg_AB_Phoenix.description>Huevo fertilizado de fénix de ánima. Se incuba en una cría.</TM_AB_Egg_AB_Phoenix.description>
+  <TM_AB_Egg_AB_TurtleIsland.label>huevo de tortuga del bosque (fert.)</TM_AB_Egg_AB_TurtleIsland.label>
+  <TM_AB_Egg_AB_TurtleIsland.description>Huevo fertilizado de tortuga del bosque. Se incuba en una cría.</TM_AB_Egg_AB_TurtleIsland.description>
+  <TM_AB_Egg_AB_SirinOwl.label>huevo de oso-búho de ánima (fert.)</TM_AB_Egg_AB_SirinOwl.label>
+  <TM_AB_Egg_AB_SirinOwl.description>Huevo fertilizado de oso-búho de ánima. Se incuba en una cría.</TM_AB_Egg_AB_SirinOwl.description>
+  <TM_AB_Egg_AB_Wyvern.label>huevo de guiverno salvaje (fert.)</TM_AB_Egg_AB_Wyvern.label>
+  <TM_AB_Egg_AB_Wyvern.description>Huevo fertilizado de guiverno salvaje. Se incuba en una cría.</TM_AB_Egg_AB_Wyvern.description>
+  <TM_AB_Egg_AB_Drake.label>huevo de draco de brasas (fert.)</TM_AB_Egg_AB_Drake.label>
+  <TM_AB_Egg_AB_Drake.description>Huevo fertilizado de draco de brasas. Se incuba en una cría.</TM_AB_Egg_AB_Drake.description>
+  <TM_AB_Egg_AB_FrostWyrm.label>huevo de lindworm glacial (fert.)</TM_AB_Egg_AB_FrostWyrm.label>
+  <TM_AB_Egg_AB_FrostWyrm.description>Huevo fertilizado de lindworm glacial. Se incuba en una cría.</TM_AB_Egg_AB_FrostWyrm.description>
+  <TM_AB_Egg_AB_Basilisk.label>huevo de basilisco pétreo (fert.)</TM_AB_Egg_AB_Basilisk.label>
+  <TM_AB_Egg_AB_Basilisk.description>Huevo fertilizado de basilisco pétreo. Se incuba en una cría.</TM_AB_Egg_AB_Basilisk.description>
+  <TM_AB_Egg_AB_Cockatrice.label>huevo de cocatriz salvaje (fert.)</TM_AB_Egg_AB_Cockatrice.label>
+  <TM_AB_Egg_AB_Cockatrice.description>Huevo fertilizado de cocatriz salvaje. Se incuba en una cría.</TM_AB_Egg_AB_Cockatrice.description>
+  <TM_AB_Egg_AB_Thunderbird.label>huevo de ave del trueno etérea (fert.)</TM_AB_Egg_AB_Thunderbird.label>
+  <TM_AB_Egg_AB_Thunderbird.description>Huevo fertilizado de ave del trueno etérea. Se incuba en una cría.</TM_AB_Egg_AB_Thunderbird.description>
+  <TM_AB_Egg_AB_Hydra.label>huevo de hidra etérea (fert.)</TM_AB_Egg_AB_Hydra.label>
+  <TM_AB_Egg_AB_Hydra.description>Huevo fertilizado de hidra etérea. Se incuba en una cría.</TM_AB_Egg_AB_Hydra.description>
+  <TM_AB_Egg_AB_Roc.label>huevo de ave roc gigante (fert.)</TM_AB_Egg_AB_Roc.label>
+  <TM_AB_Egg_AB_Roc.description>Huevo fertilizado de ave roc gigante. Se incuba en una cría.</TM_AB_Egg_AB_Roc.description>
+  <TM_AB_Egg_AB_PlagueRaven.label>huevo de cuervo de la peste (fert.)</TM_AB_Egg_AB_PlagueRaven.label>
+  <TM_AB_Egg_AB_PlagueRaven.description>Huevo fertilizado de cuervo de la peste. Se incuba en una cría.</TM_AB_Egg_AB_PlagueRaven.description>
+  <TM_AB_Egg_AB_NullSerpent.label>huevo de serpiente nula (fert.)</TM_AB_Egg_AB_NullSerpent.label>
+  <TM_AB_Egg_AB_NullSerpent.description>Huevo fertilizado de serpiente nula. Se incuba en una cría.</TM_AB_Egg_AB_NullSerpent.description>
+  <TM_AB_Egg_AB_UmbralDrake.label>huevo de draconido del vacío (fert.)</TM_AB_Egg_AB_UmbralDrake.label>
+  <TM_AB_Egg_AB_UmbralDrake.description>Huevo fertilizado de draconido del vacío. Se incuba en una cría.</TM_AB_Egg_AB_UmbralDrake.description>
+  <AB_Pegasus.label>pegaso etéreo</AB_Pegasus.label>
+  <AB_Pegasus.description>Corcel alado nacido en corrientes de Éter Puro. Prefiere praderas abiertas y rara vez ataca primero, pero se alza para golpear con sus cascos al defender la manada.</AB_Pegasus.description>
+  <AB_Unicorn.label>unicornio luminoso</AB_Unicorn.label>
+  <AB_Unicorn.description>Bestia rarísima cuyo cuerno espiral purifica el agua y frena la corrupción del éter. Aparece en parejas en bosques tranquilos; tímido, pero peligroso cuerpo a cuerpo.</AB_Unicorn.description>
+  <AB_Griffin.label>grifo celeste</AB_Griffin.label>
+  <AB_Griffin.description>Poderoso depredador con cuerpo de león y cabeza de águila que anida en riscos. Defiende su territorio en parejas; los gremios valoran su cuero y plumas.</AB_Griffin.description>
+  <AB_Hippogriff.label>hipogrifo etéreo</AB_Hippogriff.label>
+  <AB_Hippogriff.description>Pariente más dócil del grifo, fácil de domesticar y excelente montura veloz para caravanas. Prospera en praderas templadas.</AB_Hippogriff.description>
+  <AB_Kirin.label>qilin etéreo</AB_Kirin.label>
+  <AB_Kirin.description>Noble criatura con astas de ciervo y escamas de carpa. Su presencia anuncia Éter Puro cercano; apenas deja huellas al caminar.</AB_Kirin.description>
+  <AB_Simurgh.label>simurgh etéreo</AB_Simurgh.label>
+  <AB_Simurgh.description>Antigua ave gigante con cola de pavo real y pecho radiante. Resiste bien los disparos comunes y sus plumas tejen túnicas magistrales.</AB_Simurgh.description>
+  <AB_SleipnirColt.label>corcel de las grietas</AB_SleipnirColt.label>
+  <AB_SleipnirColt.description>Descendiente del mítico corcel de ocho patas, capaz de cruzar nieve y aguas someras sin frenar. Una montura extraordinariamente resistente.</AB_SleipnirColt.description>
+  <AB_StarFox.label>kitsune celestial</AB_StarFox.label>
+  <AB_StarFox.description>Astuto zorro de múltiples colas con llamas etéreas en las puntas. Caza presas pequeñas y huye al primer indicio de peligro.</AB_StarFox.description>
+  <AB_Alkonost.label>alkonost del alba</AB_Alkonost.label>
+  <AB_Alkonost.description>Ave del paraíso con alas de suave fulgor. Su canto calma a animales y colonos cercanos; sus plumas se usan en encantamientos.</AB_Alkonost.description>
+  <AB_AetherManta.label>mantarraya de nubes</AB_AetherManta.label>
+  <AB_AetherManta.description>Elegante mantarraya etérea que planea sobre los campos. Se alimenta de Éter Puro tenue y rara vez combate.</AB_AetherManta.description>
+  <AB_LeshyStag.label>ciervo leshy de ánima</AB_LeshyStag.label>
+  <AB_LeshyStag.description>Majestuoso ciervo del bosque en cuyas astas brotan ramas verdes y hongos luminosos. Su presencia acelera sutilmente el crecimiento vegetal.</AB_LeshyStag.description>
+  <AB_Jackalope.label>leprílope etéreo</AB_Jackalope.label>
+  <AB_Jackalope.description>Ágil conejo de largas orejas coronado con pequeñas astas. Se reproduce rápido, se domestica fácil y produce suave pelaje.</AB_Jackalope.description>
+  <AB_Phoenix.label>fénix de ánima</AB_Phoenix.label>
+  <AB_Phoenix.description>Ave sagrada de llama vital. Al morir deja un huevo cálido de ceniza (con largo enfriamiento) y los sanadores valoran su plumón.</AB_Phoenix.description>
+  <AB_Sphinx.label>esfinge solar</AB_Sphinx.label>
+  <AB_Sphinx.description>León alado de perfil regio y mirada serena. Se solea sobre las dunas de día y solo ataca a los intrusos.</AB_Sphinx.description>
+  <AB_DryadBoar.label>jabalí zarzal</AB_DryadBoar.label>
+  <AB_DryadBoar.description>Robusto jabalí coronado de corteza viva y lianas. Desentierra trufas y raíces con entusiasmo y embiste si se le provoca.</AB_DryadBoar.description>
+  <AB_MandrakeHound.label>sabueso mandrágora</AB_MandrakeHound.label>
+  <AB_MandrakeHound.description>Constructo canino tejido de raíces vivas, hojas y brotes amarillos. Corre en manada y deja caer una vaina de esporas al morir.</AB_MandrakeHound.description>
+  <AB_TurtleIsland.label>tortuga del bosque</AB_TurtleIsland.label>
+  <AB_TurtleIsland.description>Enorme tortuga pacífica que lleva una arboleda en miniatura sobre el caparazón. Sus pesadas placas sirven para armaduras y escudos.</AB_TurtleIsland.description>
+  <AB_SirinOwl.label>oso-búho de ánima</AB_SirinOwl.label>
+  <AB_SirinOwl.description>Masivo híbrido de búho y oso que anida en bosques boreales profundos. Feroz y territorial, capaz de destrozar armaduras de un zarpazo.</AB_SirinOwl.description>
+  <AB_MoonHare.label>liebre lunar de jade</AB_MoonHare.label>
+  <AB_MoonHare.description>Elegante liebre translúcida de ojos de jade. Bajo la luna llena destila gotas de rocío etéreo valiosas para la alquimia.</AB_MoonHare.description>
+  <AB_SelkieSeal.label>nutria selkie</AB_SelkieSeal.label>
+  <AB_SelkieSeal.description>Juguetona bestia costera y pantanosa que se desliza por agua y barro. Su piel confecciona capas inigualables contra lluvia y frío.</AB_SelkieSeal.description>
+  <AB_Wyvern.label>guiverno salvaje</AB_Wyvern.label>
+  <AB_Wyvern.description>Reptil alado bípedo con aguijón venenoso en la cola. Sobrevolando páramos áridos, acecha manadas errantes.</AB_Wyvern.description>
+  <AB_Drake.label>draco de brasas</AB_Drake.label>
+  <AB_Drake.description>Dragón cuadrúpedo sin alas que exhala descargas de Éter Salvaje. Inmune al calor, deja huellas calcinadas tras combatir.</AB_Drake.description>
+  <AB_FrostWyrm.label>lindworm glacial</AB_FrostWyrm.label>
+  <AB_FrostWyrm.description>Largo dragón serpentino del norte helado que excava la nieve buscando calor. Sus escamas son valiosísimas contra el frío.</AB_FrostWyrm.description>
+  <AB_Chimera.label>quimera salvaje</AB_Chimera.label>
+  <AB_Chimera.description>Feroz híbrido de león, cabra y cola de serpiente. Un letal depredador solitario capaz de lanzar ráfagas abrasadoras.</AB_Chimera.description>
+  <AB_Manticore.label>mantícora salvaje</AB_Manticore.label>
+  <AB_Manticore.description>León alado leonado con cola de escorpión que arroja púas venenosas. Uno de los emboscadores más mortales del desierto.</AB_Manticore.description>
+  <AB_Basilisk.label>basilisco pétreo</AB_Basilisk.label>
+  <AB_Basilisk.description>Reptil crestado de mirada paralizante y mordedura tóxica. Acecha tanto en espesuras húmedas como en arenas ardientes.</AB_Basilisk.description>
+  <AB_Cockatrice.label>cocatriz salvaje</AB_Cockatrice.label>
+  <AB_Cockatrice.description>Pequeño pero fieramente agresivo gallo con cola de serpiente. En bandada puede derribar rivales mucho mayores.</AB_Cockatrice.description>
+  <AB_Thunderbird.label>ave del trueno etérea</AB_Thunderbird.label>
+  <AB_Thunderbird.description>Colosal águila cuyas alas chisporrotean con rayos y Éter Salvaje. Aparece antes de tormentas en praderas y estepas frías.</AB_Thunderbird.description>
+  <AB_Hydra.label>hidra etérea</AB_Hydra.label>
+  <AB_Hydra.description>Horror pantanoso de tres cabezas con asombrosa regeneración. Alquimistas y gremios pagan fortunas por su sangre.</AB_Hydra.description>
+  <AB_Roc.label>ave roc gigante</AB_Roc.label>
+  <AB_Roc.description>Ave legendaria capaz de levantar un elefante. Recorre desiertos inmensos; obtener sus trofeos es una hazaña para toda la colonia.</AB_Roc.description>
+  <AB_Hellhound.label>sabueso infernal necrótico</AB_Hellhound.label>
+  <AB_Hellhound.description>Cruel sabueso necrótico de costillas humeantes y ojos ardientes. Caza en manadas por cementerios y tierras calcinadas.</AB_Hellhound.description>
+  <AB_BarrowBear.label>oso de los túmulos</AB_BarrowBear.label>
+  <AB_BarrowBear.description>Pesado oso impregnado del miasma de túmulos antiguos. Placas pálidas de hueso acorazan su pecho y hombros.</AB_BarrowBear.description>
+  <AB_CarrionBeetle.label>escarabajo carroñero</AB_CarrionBeetle.label>
+  <AB_CarrionBeetle.description>Escarabajo carroñero brillante del tamaño de un perro. Pone huevos en cadáveres frescos: quémalos antes de que surja un enjambre.</AB_CarrionBeetle.description>
+  <AB_BoneStalker.label>wendigo hueco</AB_BoneStalker.label>
+  <AB_BoneStalker.description>Enjuto depredador astado de la taiga boreal. Acecha en silencio entre ventiscas buscando rezagados.</AB_BoneStalker.description>
+  <AB_PlagueRaven.label>cuervo de la peste</AB_PlagueRaven.label>
+  <AB_PlagueRaven.description>Gran cuervo de pico óseo pálido y bruma verdosa entre las plumas. Bandadas enteras descienden sobre campos de batalla.</AB_PlagueRaven.description>
+  <AB_GraveHyena.label>hiena necrófaga</AB_GraveHyena.label>
+  <AB_GraveHyena.description>Hiena carroñera cobarde pero osada de pelaje grisáceo. Se alimenta de carroña y hostiga a los heridos.</AB_GraveHyena.description>
+  <AB_MireKelpie.label>kelpie ahogado</AB_MireKelpie.label>
+  <AB_MireKelpie.description>Flaco caballo pantanoso cubierto de crines como algas negras. Difícil de ver entre la niebla, arrastra incautos al lodazal.</AB_MireKelpie.description>
+  <AB_Chupacabra.label>chupacabras sangriento</AB_Chupacabra.label>
+  <AB_Chupacabra.description>Cazador nocturno sin pelo y con espinas que se alimenta de sangre de ganado. Salta cercas bajas con facilidad.</AB_Chupacabra.description>
+  <AB_BansheeMoth.label>polilla banshee</AB_BansheeMoth.label>
+  <AB_BansheeMoth.description>Gran polilla nocturna con dibujo de calavera en el dorso. Sus alas susurran un lamento que inquieta a los enemigos.</AB_BansheeMoth.description>
+  <AB_CryptCentipede.label>escolopendra de la cripta</AB_CryptCentipede.label>
+  <AB_CryptCentipede.description>Enorme escolopendra acorazada de cuevas y ciénagas. Sus mandíbulas gotean toxina y sus crías maduran rápido en la carroña.</AB_CryptCentipede.description>
+  <AB_VoidStalker.label>desplazador del vacío</AB_VoidStalker.label>
+  <AB_VoidStalker.description>Pantera de seis patas con tentáculos dorsales. Distorsiona la luz para dificultar disparos y acorta distancia con saltos.</AB_VoidStalker.description>
+  <AB_BeholderKin.label>ojo del vacío</AB_BeholderKin.label>
+  <AB_BeholderKin.description>Esfera flotante con un ojo descomunal y corona de tallos. Mantiene a raya a los enemigos con rayos del Vacío.</AB_BeholderKin.description>
+  <AB_MimicCrab.label>mímico de la grieta</AB_MimicCrab.label>
+  <AB_MimicCrab.description>Cambiaformas emboscador que imita un viejo cofre con runas del Vacío. Se abalanza de golpe al acercarse una presa.</AB_MimicCrab.description>
+  <AB_NullSerpent.label>serpiente nula</AB_NullSerpent.label>
+  <AB_NullSerpent.description>Serpiente colosal de escamas negras salpicadas de estrellas. Absorbe el éter cercano dejando un silencio inquietante.</AB_NullSerpent.description>
+  <AB_RiftMantis.label>mantis de fase</AB_RiftMantis.label>
+  <AB_RiftMantis.description>Alta mantis depredadora con guadañas centelleantes. Da breves embestidas y corta fácilmente armaduras ligeras.</AB_RiftMantis.description>
+  <AB_AstralJelly.label>medusa del vacío</AB_AstralJelly.label>
+  <AB_AstralJelly.description>Medusa silenciosa flotante con tentáculos bioluminiscentes. Vaga sobre llanuras frías iluminando suavemente la noche.</AB_AstralJelly.description>
+  <AB_StarHound.label>sabueso angular del vacío</AB_StarHound.label>
+  <AB_StarHound.description>Sabueso cristalino de líneas angulosas y fuego azul frío en las fauces. Surge de grietas abruptas en la realidad.</AB_StarHound.description>
+  <AB_ShoggothSlime.label>cieno abisal</AB_ShoggothSlime.label>
+  <AB_ShoggothSlime.description>Masa iridiscente repleta de ojos errantes. Se arrastra sobre carroña y se divide en especímenes menores al alimentarse.</AB_ShoggothSlime.description>
+  <AB_WhisperSpider.label>tejedora del vacío</AB_WhisperSpider.label>
+  <AB_WhisperSpider.description>Tejedora silenciosa de ocho patas con marcas violetas. Su seda del Vacío es tela suprema para túnicas arcanas.</AB_WhisperSpider.description>
+  <AB_UmbralDrake.label>draconido del vacío</AB_UmbralDrake.label>
+  <AB_UmbralDrake.description>Depredador supremo del Vacío: un elegante dragón alado del color de la medianoche. Dispara energía de eclipse y otorga trofeos invaluables.</AB_UmbralDrake.description>
+</LanguageData>

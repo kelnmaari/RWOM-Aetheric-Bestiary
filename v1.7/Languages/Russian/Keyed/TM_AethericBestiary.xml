@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_OpenBestiary>Открыть Бестиарий</TM_AB_OpenBestiary>
+  <TM_AB_OpenBestiaryDesc>Просмотр всех 50 эфирных существ: дроп, применение ресурсов, размножение, биомы и переход во внутреннюю Вики.</TM_AB_OpenBestiaryDesc>
+  <TM_AB_WindowTitle>Эфирный Бестиарий ({0} существ)</TM_AB_WindowTitle>
+  <TM_AB_FilterAll>Все</TM_AB_FilterAll>
+  <TM_AB_Affinity_Pure>Чистый</TM_AB_Affinity_Pure>
+  <TM_AB_Affinity_Anima>Анима</TM_AB_Affinity_Anima>
+  <TM_AB_Affinity_Wild>Дикий</TM_AB_Affinity_Wild>
+  <TM_AB_Affinity_Necrotic>Некро</TM_AB_Affinity_Necrotic>
+  <TM_AB_Affinity_Void>Пустота</TM_AB_Affinity_Void>
+  <TM_AB_Repro_Viviparous>Живорождение</TM_AB_Repro_Viviparous>
+  <TM_AB_Repro_Oviparous>Яйцо</TM_AB_Repro_Oviparous>
+  <TM_AB_Repro_CorpseParasite>Паразит трупов</TM_AB_Repro_CorpseParasite>
+  <TM_AB_Repro_BuddingFission>Деление / почкование</TM_AB_Repro_BuddingFission>
+  <TM_AB_Repro_SporeBloom>Споровые семена</TM_AB_Repro_SporeBloom>
+  <TM_AB_ReproNote_Viviparous>Естественное живорождение по ванильной системе беременности RimWorld.</TM_AB_ReproNote_Viviparous>
+  <TM_AB_ReproNote_Oviparous>Откладывает оплодотворённые яйца, из которых вылупляется тот же вид.</TM_AB_ReproNote_Oviparous>
+  <TM_AB_ReproNote_CorpseParasite>Откладывает яйца в свежие трупы поблизости — сожгите или закопайте тело до вылупления.</TM_AB_ReproNote_CorpseParasite>
+  <TM_AB_ReproNote_BuddingFission>Периодически делится или почкуется при сытости и наличии эфира рядом.</TM_AB_ReproNote_BuddingFission>
+  <TM_AB_ReproNote_SporeBloom>После гибели оставляет живой споровый стручок, прорастающий на плодородной почве.</TM_AB_ReproNote_SporeBloom>
+  <TM_AB_BodySize>Размер тела</TM_AB_BodySize>
+  <TM_AB_PackSize>Размер стаи</TM_AB_PackSize>
+  <TM_AB_OpenInWiki>Открыть в Вики</TM_AB_OpenInWiki>
+  <TM_AB_SectionRepro>Размножение</TM_AB_SectionRepro>
+  <TM_AB_SectionDrops>Дроп при разделке</TM_AB_SectionDrops>
+  <TM_AB_SectionUses>Где используется</TM_AB_SectionUses>
+  <TM_AB_SectionBiomes>Биомы (вес спавна)</TM_AB_SectionBiomes>
+  <TM_AB_DropEgg>яйцо</TM_AB_DropEgg>
+  <TM_AB_UsesFallback>Торговля, кулинария, экипировка и контракты гильдий.</TM_AB_UsesFallback>
+  <TM_AB_UseCook>Готовка блюд (обычная и эфирная плита)</TM_AB_UseCook>
+  <TM_AB_UseLeather>Пошив одежды и брони (с защитой от арканы)</TM_AB_UseLeather>
+  <TM_AB_UseBones>Ресурс для крафта и строительства (крупная кость)</TM_AB_UseBones>
+  <TM_AB_UseTrade>Принимается в контрактах гильдий RWoM: Aether Trade</TM_AB_UseTrade>
+  <TM_AB_BiomesNone>Редко / фолбэк для модовых биомов</TM_AB_BiomesNone>
+  <TM_AB_CorpseBroodInspect>Кладка паразита ({0}): вылупится через {1} ч</TM_AB_CorpseBroodInspect>
+  <TM_AB_PodProgress>Прорастание споры: {0}%</TM_AB_PodProgress>
+  <TM_AB_Encounter_Pure>Фауна чистого эфира. Обитает на спокойных лугах, в предгорьях и светлых лесах.</TM_AB_Encounter_Pure>
+  <TM_AB_Encounter_Anima>Звери анимы. Тянутся к древним рощам, живым лесам и тёплым болотам.</TM_AB_Encounter_Anima>
+  <TM_AB_Encounter_Wild>Хищники дикого эфира. Охотятся в пустынях, тундре, степях и суровых землях.</TM_AB_Encounter_Wild>
+  <TM_AB_Encounter_Necrotic>Некротические твари. Встречаются на болотах, в холодных пустошах и на полях битв.</TM_AB_Encounter_Necrotic>
+  <TM_AB_Encounter_Void>Аномалии пустоты. Появляются в пещерах, выжженных землях и на границе завесы.</TM_AB_Encounter_Void>
+</LanguageData>

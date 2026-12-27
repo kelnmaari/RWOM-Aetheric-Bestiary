@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_OpenBestiary>打开图鉴</TM_AB_OpenBestiary>
+  <TM_AB_OpenBestiaryDesc>查看全部 50 种以太生物的掉落物、用途、繁殖方式、生态群落和内置百科链接。</TM_AB_OpenBestiaryDesc>
+  <TM_AB_WindowTitle>以太图鉴（{0} 种生物）</TM_AB_WindowTitle>
+  <TM_AB_FilterAll>全部</TM_AB_FilterAll>
+  <TM_AB_Affinity_Pure>纯净</TM_AB_Affinity_Pure>
+  <TM_AB_Affinity_Anima>生机</TM_AB_Affinity_Anima>
+  <TM_AB_Affinity_Wild>狂野</TM_AB_Affinity_Wild>
+  <TM_AB_Affinity_Necrotic>死灵</TM_AB_Affinity_Necrotic>
+  <TM_AB_Affinity_Void>虚空</TM_AB_Affinity_Void>
+  <TM_AB_Repro_Viviparous>胎生</TM_AB_Repro_Viviparous>
+  <TM_AB_Repro_Oviparous>卵生</TM_AB_Repro_Oviparous>
+  <TM_AB_Repro_CorpseParasite>尸体寄生</TM_AB_Repro_CorpseParasite>
+  <TM_AB_Repro_BuddingFission>出芽 / 分裂</TM_AB_Repro_BuddingFission>
+  <TM_AB_Repro_SporeBloom>孢子荚</TM_AB_Repro_SporeBloom>
+  <TM_AB_ReproNote_Viviparous>使用 RimWorld 原版妊娠系统自然胎生。</TM_AB_ReproNote_Viviparous>
+  <TM_AB_ReproNote_Oviparous>产下受精蛋，孵化出同种幼体。</TM_AB_ReproNote_Oviparous>
+  <TM_AB_ReproNote_CorpseParasite>在附近的新鲜尸体中产卵；请在孵化前焚毁或埋葬尸体。</TM_AB_ReproNote_CorpseParasite>
+  <TM_AB_ReproNote_BuddingFission>饱食且周围以太充足时定期分裂或出芽繁殖。</TM_AB_ReproNote_BuddingFission>
+  <TM_AB_ReproNote_SporeBloom>死亡后掉落活体孢子荚，在肥沃土壤上发芽成幼体。</TM_AB_ReproNote_SporeBloom>
+  <TM_AB_BodySize>体型</TM_AB_BodySize>
+  <TM_AB_PackSize>群落规模</TM_AB_PackSize>
+  <TM_AB_OpenInWiki>在百科中打开</TM_AB_OpenInWiki>
+  <TM_AB_SectionRepro>繁殖方式</TM_AB_SectionRepro>
+  <TM_AB_SectionDrops>屠宰与掉落</TM_AB_SectionDrops>
+  <TM_AB_SectionUses>用途</TM_AB_SectionUses>
+  <TM_AB_SectionBiomes>生态群落（刷新权重）</TM_AB_SectionBiomes>
+  <TM_AB_DropEgg>蛋</TM_AB_DropEgg>
+  <TM_AB_UsesFallback>用于贸易、烹饪、装备制作或公会委托。</TM_AB_UsesFallback>
+  <TM_AB_UseCook>烹饪食物（普通炉灶与奥术炉灶）</TM_AB_UseCook>
+  <TM_AB_UseLeather>缝制衣物与护甲（附带奥术抗性）</TM_AB_UseLeather>
+  <TM_AB_UseBones>制作与建筑材料（大型骨骼）</TM_AB_UseBones>
+  <TM_AB_UseTrade>可用于 RWoM: Aether Trade 公会委托</TM_AB_UseTrade>
+  <TM_AB_BiomesNone>稀有 / 模组群落自动适配</TM_AB_BiomesNone>
+  <TM_AB_CorpseBroodInspect>寄生虫卵（{0}）：{1} 小时后孵化</TM_AB_CorpseBroodInspect>
+  <TM_AB_PodProgress>孢子萌发进度：{0}%</TM_AB_PodProgress>
+  <TM_AB_Encounter_Pure>纯净以太生物。常见于宁静的草地、高地与明亮森林。</TM_AB_Encounter_Pure>
+  <TM_AB_Encounter_Anima>生机以太野兽。常出现在古老林地、茂密森林与温暖沼泽。</TM_AB_Encounter_Anima>
+  <TM_AB_Encounter_Wild>狂野以太掠食者。出没于荒漠、冻原、风暴平原与险恶荒野。</TM_AB_Encounter_Wild>
+  <TM_AB_Encounter_Necrotic>死灵以太生物。游荡在沼泽、寒冷废墟与新鲜战场周围。</TM_AB_Encounter_Necrotic>
+  <TM_AB_Encounter_Void>虚空异象生物。现身于洞穴、裂痕荒地与帷幕稀薄的野外。</TM_AB_Encounter_Void>
+</LanguageData>

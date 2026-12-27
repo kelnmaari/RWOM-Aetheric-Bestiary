@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AB_Pegasus.label>pegaso etéreo</AB_Pegasus.label>
+  <AB_Unicorn.label>unicornio luminoso</AB_Unicorn.label>
+  <AB_Griffin.label>grifo celeste</AB_Griffin.label>
+  <AB_Hippogriff.label>hipogrifo etéreo</AB_Hippogriff.label>
+  <AB_Kirin.label>qilin etéreo</AB_Kirin.label>
+  <AB_Simurgh.label>simurgh etéreo</AB_Simurgh.label>
+  <AB_SleipnirColt.label>corcel de las grietas</AB_SleipnirColt.label>
+  <AB_StarFox.label>kitsune celestial</AB_StarFox.label>
+  <AB_Alkonost.label>alkonost del alba</AB_Alkonost.label>
+  <AB_AetherManta.label>mantarraya de nubes</AB_AetherManta.label>
+  <AB_LeshyStag.label>ciervo leshy de ánima</AB_LeshyStag.label>
+  <AB_Jackalope.label>leprílope etéreo</AB_Jackalope.label>
+  <AB_Phoenix.label>fénix de ánima</AB_Phoenix.label>
+  <AB_Sphinx.label>esfinge solar</AB_Sphinx.label>
+  <AB_DryadBoar.label>jabalí zarzal</AB_DryadBoar.label>
+  <AB_MandrakeHound.label>sabueso mandrágora</AB_MandrakeHound.label>
+  <AB_TurtleIsland.label>tortuga del bosque</AB_TurtleIsland.label>
+  <AB_SirinOwl.label>oso-búho de ánima</AB_SirinOwl.label>
+  <AB_MoonHare.label>liebre lunar de jade</AB_MoonHare.label>
+  <AB_SelkieSeal.label>nutria selkie</AB_SelkieSeal.label>
+  <AB_Wyvern.label>guiverno salvaje</AB_Wyvern.label>
+  <AB_Drake.label>draco de brasas</AB_Drake.label>
+  <AB_FrostWyrm.label>lindworm glacial</AB_FrostWyrm.label>
+  <AB_Chimera.label>quimera salvaje</AB_Chimera.label>
+  <AB_Manticore.label>mantícora salvaje</AB_Manticore.label>
+  <AB_Basilisk.label>basilisco pétreo</AB_Basilisk.label>
+  <AB_Cockatrice.label>cocatriz salvaje</AB_Cockatrice.label>
+  <AB_Thunderbird.label>ave del trueno etérea</AB_Thunderbird.label>
+  <AB_Hydra.label>hidra etérea</AB_Hydra.label>
+  <AB_Roc.label>ave roc gigante</AB_Roc.label>
+  <AB_Hellhound.label>sabueso infernal necrótico</AB_Hellhound.label>
+  <AB_BarrowBear.label>oso de los túmulos</AB_BarrowBear.label>
+  <AB_CarrionBeetle.label>escarabajo carroñero</AB_CarrionBeetle.label>
+  <AB_BoneStalker.label>wendigo hueco</AB_BoneStalker.label>
+  <AB_PlagueRaven.label>cuervo de la peste</AB_PlagueRaven.label>
+  <AB_GraveHyena.label>hiena necrófaga</AB_GraveHyena.label>
+  <AB_MireKelpie.label>kelpie ahogado</AB_MireKelpie.label>
+  <AB_Chupacabra.label>chupacabras sangriento</AB_Chupacabra.label>
+  <AB_BansheeMoth.label>polilla banshee</AB_BansheeMoth.label>
+  <AB_CryptCentipede.label>escolopendra de la cripta</AB_CryptCentipede.label>
+  <AB_VoidStalker.label>desplazador del vacío</AB_VoidStalker.label>
+  <AB_BeholderKin.label>ojo del vacío</AB_BeholderKin.label>
+  <AB_MimicCrab.label>mímico de la grieta</AB_MimicCrab.label>
+  <AB_NullSerpent.label>serpiente nula</AB_NullSerpent.label>
+  <AB_RiftMantis.label>mantis de fase</AB_RiftMantis.label>
+  <AB_AstralJelly.label>medusa del vacío</AB_AstralJelly.label>
+  <AB_StarHound.label>sabueso angular del vacío</AB_StarHound.label>
+  <AB_ShoggothSlime.label>cieno abisal</AB_ShoggothSlime.label>
+  <AB_WhisperSpider.label>tejedora del vacío</AB_WhisperSpider.label>
+  <AB_UmbralDrake.label>draconido del vacío</AB_UmbralDrake.label>
+</LanguageData>

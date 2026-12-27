@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_OpenBestiary>Abrir Bestiário</TM_AB_OpenBestiary>
+  <TM_AB_OpenBestiaryDesc>Inspeciona todas as 50 criaturas etéreas, os seus drops, usos, reprodução, biomas e ligação à Wiki interna.</TM_AB_OpenBestiaryDesc>
+  <TM_AB_WindowTitle>Bestiário Etéreo ({0} criaturas)</TM_AB_WindowTitle>
+  <TM_AB_FilterAll>Todos</TM_AB_FilterAll>
+  <TM_AB_Affinity_Pure>Puro</TM_AB_Affinity_Pure>
+  <TM_AB_Affinity_Anima>Ânima</TM_AB_Affinity_Anima>
+  <TM_AB_Affinity_Wild>Selvagem</TM_AB_Affinity_Wild>
+  <TM_AB_Affinity_Necrotic>Necro</TM_AB_Affinity_Necrotic>
+  <TM_AB_Affinity_Void>Vazio</TM_AB_Affinity_Void>
+  <TM_AB_Repro_Viviparous>Vivíparo</TM_AB_Repro_Viviparous>
+  <TM_AB_Repro_Oviparous>Ovíparo</TM_AB_Repro_Oviparous>
+  <TM_AB_Repro_CorpseParasite>Parasita de cadáveres</TM_AB_Repro_CorpseParasite>
+  <TM_AB_Repro_BuddingFission>Brotamento / fissão</TM_AB_Repro_BuddingFission>
+  <TM_AB_Repro_SporeBloom>Vagem de esporos</TM_AB_Repro_SporeBloom>
+  <TM_AB_ReproNote_Viviparous>Dá à luz naturalmente usando a gestação original do RimWorld.</TM_AB_ReproNote_Viviparous>
+  <TM_AB_ReproNote_Oviparous>Põe ovos fertilizados que eclodem na mesma espécie.</TM_AB_ReproNote_Oviparous>
+  <TM_AB_ReproNote_CorpseParasite>Implanta ovos em cadáveres frescos próximos; queime ou enterre antes que eclodam.</TM_AB_ReproNote_CorpseParasite>
+  <TM_AB_ReproNote_BuddingFission>Divide-se ou brota periodicamente quando alimentado e com Éter próximo.</TM_AB_ReproNote_BuddingFission>
+  <TM_AB_ReproNote_SporeBloom>Larga uma vagem viva ao morrer que germina em solo fértil.</TM_AB_ReproNote_SporeBloom>
+  <TM_AB_BodySize>Tamanho</TM_AB_BodySize>
+  <TM_AB_PackSize>Grupo</TM_AB_PackSize>
+  <TM_AB_OpenInWiki>Abrir na Wiki</TM_AB_OpenInWiki>
+  <TM_AB_SectionRepro>Reprodução</TM_AB_SectionRepro>
+  <TM_AB_SectionDrops>Drops e desmanche</TM_AB_SectionDrops>
+  <TM_AB_SectionUses>Usado para</TM_AB_SectionUses>
+  <TM_AB_SectionBiomes>Biomas (peso)</TM_AB_SectionBiomes>
+  <TM_AB_DropEgg>ovo</TM_AB_DropEgg>
+  <TM_AB_UsesFallback>Comércio, culinária, equipamento ou contratos de guilda.</TM_AB_UsesFallback>
+  <TM_AB_UseCook>Cozinha (fogão normal e arcano)</TM_AB_UseCook>
+  <TM_AB_UseLeather>Roupa e armadura (com resistência arcana)</TM_AB_UseLeather>
+  <TM_AB_UseBones>Material de criação e construção (osso grande)</TM_AB_UseBones>
+  <TM_AB_UseTrade>Aceite em contratos de RWoM: Aether Trade</TM_AB_UseTrade>
+  <TM_AB_BiomesNone>Raro / alternativa para biomas de mods</TM_AB_BiomesNone>
+  <TM_AB_CorpseBroodInspect>Ninhada parasita ({0}): eclode em {1} h</TM_AB_CorpseBroodInspect>
+  <TM_AB_PodProgress>Progresso de germinação: {0}%</TM_AB_PodProgress>
+  <TM_AB_Encounter_Pure>Fauna de Éter Puro. Vaga por prados serenos, planaltos e florestas luminosas.</TM_AB_Encounter_Pure>
+  <TM_AB_Encounter_Anima>Feras de Ânima. Atraídas por bosques antigos, florestas vivas e pântanos quentes.</TM_AB_Encounter_Anima>
+  <TM_AB_Encounter_Wild>Predadores de Éter Selvagem. Caçam em desertos, tundra, planícies tempestuosas e terras hostis.</TM_AB_Encounter_Wild>
+  <TM_AB_Encounter_Necrotic>Criaturas necróticas. Assombram pântanos, ruínas frias e campos de batalha recentes.</TM_AB_Encounter_Necrotic>
+  <TM_AB_Encounter_Void>Anomalias do Vazio. Surgem em cavernas, terras arrasadas e ermos de véu fino.</TM_AB_Encounter_Void>
+</LanguageData>

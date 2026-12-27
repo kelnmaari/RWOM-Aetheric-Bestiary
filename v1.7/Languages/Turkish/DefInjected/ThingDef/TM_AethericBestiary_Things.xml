@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_BestiaryStand.label>eterik yaratık külliyatı kürsüsü</TM_AB_BestiaryStand.label>
+  <TM_AB_BestiaryStand.description>50 eterik yaratığın tümünü, ganimetlerini, üretim ve lonca sözleşmesi kullanımlarını, üreme biçimlerini ve RWoM Büyü Kitabı Wiki bağlantılarını kataloglayan 1x1 bir kürsü.</TM_AB_BestiaryStand.description>
+  <TM_AB_Meat_Pure.label>saf eter eti</TM_AB_Meat_Pure.label>
+  <TM_AB_Meat_Pure.description>Saf Eter ile dolu yaratıklardan elde edilen hafif, parıltılı et.</TM_AB_Meat_Pure.description>
+  <TM_AB_Meat_Anima.label>anima eti</TM_AB_Meat_Anima.label>
+  <TM_AB_Meat_Anima.description>Orman ve yaşam ruhu yaratıklarından alınan canlılık verici et.</TM_AB_Meat_Anima.description>
+  <TM_AB_Meat_Wild.label>vahşi yaratık eti</TM_AB_Meat_Wild.label>
+  <TM_AB_Meat_Wild.description>Fırtına ve ejder soyu canavarlardan alınan yoğun ve aromatik et.</TM_AB_Meat_Wild.description>
+  <TM_AB_Meat_Necrotic.label>bozulmuş mezar eti</TM_AB_Meat_Necrotic.label>
+  <TM_AB_Meat_Necrotic.description>Nekrotik yaratıklardan alınan koyu, keskin kokulu et. İyice pişirilmelidir.</TM_AB_Meat_Necrotic.description>
+  <TM_AB_Meat_Void.label>hiçlik eti</TM_AB_Meat_Void.label>
+  <TM_AB_Meat_Void.description>Hiçlik anomalilerinden alınan soğuk ve hafifçe titreşen et.</TM_AB_Meat_Void.description>
+  <TM_AB_Hide_Pure.label>saf eter postu</TM_AB_Hide_Pure.label>
+  <TM_AB_Hide_Pure.description>Saf Eter ile işlenmiş ipeksi, soluk post.</TM_AB_Hide_Pure.description>
+  <TM_AB_Hide_Anima.label>anima kürkü</TM_AB_Hide_Anima.label>
+  <TM_AB_Hide_Anima.description>Druidler ve koruyucular tarafından değer verilen esnek, canlı tonlu kürk.</TM_AB_Hide_Anima.description>
+  <TM_AB_Hide_Wild_Scales.label>vahşi ejder pulu</TM_AB_Hide_Wild_Scales.label>
+  <TM_AB_Hide_Wild_Scales.description>Ejderha, drake ve hidralardan elde edilen sert üst üste binen pullar.</TM_AB_Hide_Wild_Scales.description>
+  <TM_AB_Hide_Necrotic_Chitin.label>nekrotik kitin</TM_AB_Hide_Necrotic_Chitin.label>
+  <TM_AB_Hide_Necrotic_Chitin.description>Mezar böcekleri ve ölümsüz yaratıklardan alınan sert koyu kitin.</TM_AB_Hide_Necrotic_Chitin.description>
+  <TM_AB_Hide_Void_Scales.label>hiçlik pulu</TM_AB_Hide_Void_Scales.label>
+  <TM_AB_Hide_Void_Scales.description>Hiçlik dehşetleri ve ejderciklerinden alınan ışığı yutan yıldızsız pullar.</TM_AB_Hide_Void_Scales.description>
+  <TM_AB_AetherBone.label>ağır eter kemiği</TM_AB_AetherBone.label>
+  <TM_AB_AetherBone.description>Büyük veya devasa efsanevi yaratıklardan alınan yoğun kemik.</TM_AB_AetherBone.description>
+  <TM_AB_Trophy_Pure.label>saf eter tacı</TM_AB_Trophy_Pure.label>
+  <TM_AB_Trophy_Pure.description>Saf Eter yaratığından alınan ışıldayan tüy, inci veya ibik.</TM_AB_Trophy_Pure.description>
+  <TM_AB_Trophy_Anima.label>anima özodun parçası</TM_AB_Trophy_Anima.label>
+  <TM_AB_Trophy_Anima.description>Anima yaratıklarından toplanan canlı bitkisel veya ruhani kalıntı.</TM_AB_Trophy_Anima.description>
+  <TM_AB_Trophy_Wild.label>vahşi fırtına bezi</TM_AB_Trophy_Wild.label>
+  <TM_AB_Trophy_Wild.description>Vahşi canavardan alınan uçucu diş, diken veya zehir bezi.</TM_AB_Trophy_Wild.description>
+  <TM_AB_Trophy_Necrotic.label>mezar bağlı kalıntı</TM_AB_Trophy_Necrotic.label>
+  <TM_AB_Trophy_Necrotic.description>Nekromanserler ve loncalar tarafından aranan lanetli boncuk, özsu veya reçine.</TM_AB_Trophy_Necrotic.description>
+  <TM_AB_Trophy_Void.label>hiçlik anomalisi çekirdeği</TM_AB_Trophy_Void.label>
+  <TM_AB_Trophy_Void.description>Hiçlik varlığından koparılmış değişken parça.</TM_AB_Trophy_Void.description>
+  <TM_AB_UnicornHorn.label>tek boynuzlu at boynuzu</TM_AB_UnicornHorn.label>
+  <TM_AB_UnicornHorn.description>Sakinleştirici Saf Eter yayan sarmal sedefli boynuz.</TM_AB_UnicornHorn.description>
+  <TM_AB_PhoenixAsh.label>anka külü şişesi</TM_AB_PhoenixAsh.label>
+  <TM_AB_PhoenixAsh.description>Bir Anima Ankasından alınan sıcak kızıl-altın kül.</TM_AB_PhoenixAsh.description>
+  <TM_AB_HydraBlood.label>hidra kanı şişesi</TM_AB_HydraBlood.label>
+  <TM_AB_HydraBlood.description>Simyacıların ve loncaların aradığı güçlü yenileyici özsu.</TM_AB_HydraBlood.description>
+  <TM_AB_VoidSilk.label>hiçlik ipeği</TM_AB_VoidSilk.label>
+  <TM_AB_VoidSilk.description>Hiçlik Dokuyucusu tarafından örülen hafif, yıldız benekli ipek.</TM_AB_VoidSilk.description>
+  <TM_AB_DragonHeart.label>tutulma ejderi kalbi</TM_AB_DragonHeart.label>
+  <TM_AB_DragonHeart.description>Hiçlik Ejderciğinden alınan soğuk, yankılanan kalp.</TM_AB_DragonHeart.description>
+  <TM_AB_MandrakePod.label>adamotu spor kapsülü</TM_AB_MandrakePod.label>
+  <TM_AB_MandrakePod.description>Verimli toprakta bir Adamotu Tazısı olarak filizlenir.</TM_AB_MandrakePod.description>
+  <TM_AB_Egg_AB_Griffin.label>gök grifonu yumurtası (döll.)</TM_AB_Egg_AB_Griffin.label>
+  <TM_AB_Egg_AB_Griffin.description>gök grifonu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Griffin.description>
+  <TM_AB_Egg_AB_Hippogriff.label>eter hipogrifi yumurtası (döll.)</TM_AB_Egg_AB_Hippogriff.label>
+  <TM_AB_Egg_AB_Hippogriff.description>eter hipogrifi döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Hippogriff.description>
+  <TM_AB_Egg_AB_Simurgh.label>eter simurgu yumurtası (döll.)</TM_AB_Egg_AB_Simurgh.label>
+  <TM_AB_Egg_AB_Simurgh.description>eter simurgu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Simurgh.description>
+  <TM_AB_Egg_AB_Alkonost.label>şafak alkonostu yumurtası (döll.)</TM_AB_Egg_AB_Alkonost.label>
+  <TM_AB_Egg_AB_Alkonost.description>şafak alkonostu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Alkonost.description>
+  <TM_AB_Egg_AB_Phoenix.label>anima ankası yumurtası (döll.)</TM_AB_Egg_AB_Phoenix.label>
+  <TM_AB_Egg_AB_Phoenix.description>anima ankası döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Phoenix.description>
+  <TM_AB_Egg_AB_TurtleIsland.label>koru kaplumbağası yumurtası (döll.)</TM_AB_Egg_AB_TurtleIsland.label>
+  <TM_AB_Egg_AB_TurtleIsland.description>koru kaplumbağası döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_TurtleIsland.description>
+  <TM_AB_Egg_AB_SirinOwl.label>anima baykuş-ayısı yumurtası (döll.)</TM_AB_Egg_AB_SirinOwl.label>
+  <TM_AB_Egg_AB_SirinOwl.description>anima baykuş-ayısı döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_SirinOwl.description>
+  <TM_AB_Egg_AB_Wyvern.label>vahşi vayvern yumurtası (döll.)</TM_AB_Egg_AB_Wyvern.label>
+  <TM_AB_Egg_AB_Wyvern.description>vahşi vayvern döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Wyvern.description>
+  <TM_AB_Egg_AB_Drake.label>kor ejderi yumurtası (döll.)</TM_AB_Egg_AB_Drake.label>
+  <TM_AB_Egg_AB_Drake.description>kor ejderi döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Drake.description>
+  <TM_AB_Egg_AB_FrostWyrm.label>buz lindwormu yumurtası (döll.)</TM_AB_Egg_AB_FrostWyrm.label>
+  <TM_AB_Egg_AB_FrostWyrm.description>buz lindwormu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_FrostWyrm.description>
+  <TM_AB_Egg_AB_Basilisk.label>taş basiliski yumurtası (döll.)</TM_AB_Egg_AB_Basilisk.label>
+  <TM_AB_Egg_AB_Basilisk.description>taş basiliski döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Basilisk.description>
+  <TM_AB_Egg_AB_Cockatrice.label>vahşi kokatris yumurtası (döll.)</TM_AB_Egg_AB_Cockatrice.label>
+  <TM_AB_Egg_AB_Cockatrice.description>vahşi kokatris döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Cockatrice.description>
+  <TM_AB_Egg_AB_Thunderbird.label>eter gök gürültüsü kuşu yumurtası (döll.)</TM_AB_Egg_AB_Thunderbird.label>
+  <TM_AB_Egg_AB_Thunderbird.description>eter gök gürültüsü kuşu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Thunderbird.description>
+  <TM_AB_Egg_AB_Hydra.label>eter hidrası yumurtası (döll.)</TM_AB_Egg_AB_Hydra.label>
+  <TM_AB_Egg_AB_Hydra.description>eter hidrası döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Hydra.description>
+  <TM_AB_Egg_AB_Roc.label>dev anka kuşu yumurtası (döll.)</TM_AB_Egg_AB_Roc.label>
+  <TM_AB_Egg_AB_Roc.description>dev anka kuşu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_Roc.description>
+  <TM_AB_Egg_AB_PlagueRaven.label>veba kuzgunu yumurtası (döll.)</TM_AB_Egg_AB_PlagueRaven.label>
+  <TM_AB_Egg_AB_PlagueRaven.description>veba kuzgunu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_PlagueRaven.description>
+  <TM_AB_Egg_AB_NullSerpent.label>hiçlik yılanı yumurtası (döll.)</TM_AB_Egg_AB_NullSerpent.label>
+  <TM_AB_Egg_AB_NullSerpent.description>hiçlik yılanı döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_NullSerpent.description>
+  <TM_AB_Egg_AB_UmbralDrake.label>hiçlik ejderciği yumurtası (döll.)</TM_AB_Egg_AB_UmbralDrake.label>
+  <TM_AB_Egg_AB_UmbralDrake.description>hiçlik ejderciği döllenmiş yumurtası. Kuluçkada yavruya dönüşür.</TM_AB_Egg_AB_UmbralDrake.description>
+  <AB_Pegasus.label>eter pegasusu</AB_Pegasus.label>
+  <AB_Pegasus.description>Saf Eter akımlarında doğmuş kanatlı bir küheylan. Açık çayırları tercih eder, nadiren ilk saldıran olur ama sürüsünü savunurken yükselip toynaklarıyla vurur.</AB_Pegasus.description>
+  <AB_Unicorn.label>ışık boynuzlu tekboynuz</AB_Unicorn.label>
+  <AB_Unicorn.description>Sarmal boynuzu suyu arındıran ve çevredeki eter bozulmasını yavaşlatan nadir bir yaratık. Sakin ormanlarda çiftler halinde görülür; ürkektir ama yakın dövüşte tehlikelidir.</AB_Unicorn.description>
+  <AB_Griffin.label>gök grifonu</AB_Griffin.label>
+  <AB_Griffin.description>Aslan gövdeli ve kartal başlı, kayalık çıkıntılara yuva yapan güçlü bir yırtıcı. Bölgesini çiftler halinde korur; sağlam postu ve tüyleri loncalar için değerlidir.</AB_Griffin.description>
+  <AB_Hippogriff.label>eter hipogrifi</AB_Hippogriff.label>
+  <AB_Hippogriff.description>Grifonun daha uysal akrabası; kolay evcilleştirilir ve hızlı kervan bineği olarak uygundur. Ilıman çayırlarda rahat yaşar.</AB_Hippogriff.description>
+  <AB_Kirin.label>eter kirini</AB_Kirin.label>
+  <AB_Kirin.description>Geyik boynuzlu ve sazan pullu asil yaratık. Varlığı yakındaki Saf Eter'i müjdeler; toynakları toprakta neredeyse hiç iz bırakmaz.</AB_Kirin.description>
+  <AB_Simurgh.label>eter simurgu</AB_Simurgh.label>
+  <AB_Simurgh.description>Tavus kuşu kuyruklu ve ışıldayan göğüslü kadim dev kuş. Sıradan ateşli silahlara iyi dayanır; tüyleri usta işi cüppelere dokunur.</AB_Simurgh.description>
+  <AB_SleipnirColt.label>yarık atı</AB_SleipnirColt.label>
+  <AB_SleipnirColt.description>Efsanevi sekiz bacaklı atın soyundan gelen, kar ve sığ sularda yavaşlamadan koşabilen olağanüstü dayanıklı binek.</AB_SleipnirColt.description>
+  <AB_StarFox.label>göksel kitsune</AB_StarFox.label>
+  <AB_StarFox.description>Kuyruk uçları eter alevleriyle parlayan kurnaz çok kuyruklu tilki. Küçük avları yakalar ve tehlike anında hızla kaçar.</AB_StarFox.description>
+  <AB_Alkonost.label>şafak alkonostu</AB_Alkonost.label>
+  <AB_Alkonost.description>Kanatları yumuşakça parlayan cennet kuşu. Şarkısı çevredeki hayvanları ve kolonicileri sakinleştirir; tüyleri büyüleme işlerinde kullanılır.</AB_Alkonost.description>
+  <AB_AetherManta.label>bulut vatozu</AB_AetherManta.label>
+  <AB_AetherManta.description>Açık ovaların üzerinde deniz vatozu gibi süzülen zarif eterik vatoz. Seyrek Saf Eter ile beslenir ve nadiren savaşır.</AB_AetherManta.description>
+  <AB_LeshyStag.label>anima leşi geyiği</AB_LeshyStag.label>
+  <AB_LeshyStag.description>Boynuzlarından yeşil filizler ve ışıldayan küçük mantarlar çıkan görkemli orman geyiği. Çevresindeki bitkilerin büyümesini hafifçe hızlandırır.</AB_LeshyStag.description>
+  <AB_Jackalope.label>eter boynuzlu tavşanı</AB_Jackalope.label>
+  <AB_Jackalope.description>Minyatür geyik boynuzlu çevik uzun kulaklı tavşan. Hızlı ürer, çiftlik hayvanı olarak kolay evcilleştirilir ve yumuşak kürk verir.</AB_Jackalope.description>
+  <AB_Phoenix.label>anima ankası</AB_Phoenix.label>
+  <AB_Phoenix.description>Canlı alevin kutsal kuşu. Öldüğünde sıcak bir kül yumurtası bırakır (uzun yeniden doğuş süresiyle) ve yumuşak tüyleri şifacılarca değerlidir.</AB_Phoenix.description>
+  <AB_Sphinx.label>güneş sfenksi</AB_Sphinx.label>
+  <AB_Sphinx.description>Asil profilli ve sakin bakışlı kanatlı aslan. Gündüzleri çöl kumullarında güneşlenir ve yalnızca bölgesine girenleri saldırır.</AB_Sphinx.description>
+  <AB_DryadBoar.label>diken sırtlı yaban domuzu</AB_DryadBoar.label>
+  <AB_DryadBoar.description>Canlı kabuk ve sarmaşık yeleli tıknaz yaban domuzu. Trüf mantarı ve kök çıkarır; kışkırtıldığında düşmanları devirir.</AB_DryadBoar.description>
+  <AB_MandrakeHound.label>adamotu tazısı</AB_MandrakeHound.label>
+  <AB_MandrakeHound.description>Canlı kökler, yapraklar ve sarı tomurcuklardan örülmüş köpek benzeri varlık. Sürü halinde koşar, ölünce spor kapsülü düşürür.</AB_MandrakeHound.description>
+  <AB_TurtleIsland.label>koru kaplumbağası</AB_TurtleIsland.label>
+  <AB_TurtleIsland.description>Sırtında minyatür bir koru taşıyan devasa barışçıl kaplumbağa. Ağır plakalarından sağlam zırhlar ve kalkanlar yapılır.</AB_TurtleIsland.description>
+  <AB_SirinOwl.label>anima baykuş-ayısı</AB_SirinOwl.label>
+  <AB_SirinOwl.description>Derin kuzey ormanlarında yuva yapan iri baykuş-ayı melezi. Bölgeci ve yırtıcıdır; tek pençe darbesiyle zırh kırabilir.</AB_SirinOwl.description>
+  <AB_MoonHare.label>yeşim ay tavşanı</AB_MoonHare.label>
+  <AB_MoonHare.description>Yeşim gözlü, yarı saydam zarif tavşan. Dolunayda simya için değerli eter çiyi damlaları biriktirir.</AB_MoonHare.description>
+  <AB_SelkieSeal.label>gelgit selkie su samuru</AB_SelkieSeal.label>
+  <AB_SelkieSeal.description>Suda ve çamurda zahmetsizce kayan oyuncu kıyı-bataklık yaratığı. Kürkü yağmur ve soğuğa karşı eşsiz pelerinler verir.</AB_SelkieSeal.description>
+  <AB_Wyvern.label>vahşi vayvern</AB_Wyvern.label>
+  <AB_Wyvern.description>Kuyruğunda zehirli iğnesi olan iki ayaklı kanatlı sürüngen. Kurak bozkırlar üzerinde döner ve gezgin sürüleri avlar.</AB_Wyvern.description>
+  <AB_Drake.label>kor ejderi</AB_Drake.label>
+  <AB_Drake.description>Vahşi Eter alevleri püskürten kanatsız dört ayaklı ejderha. Sıcaktan etkilenmez ve savaş alanında kavrulmuş izler bırakır.</AB_Drake.description>
+  <AB_FrostWyrm.label>buz lindwormu</AB_FrostWyrm.label>
+  <AB_FrostWyrm.description>Donmuş kuzeyde sıcaklık arayıp karları yaran kanatsız uzun yılan-ejderha. Soğuk koruması sağlayan pulları çok değerlidir.</AB_FrostWyrm.description>
+  <AB_Chimera.label>vahşi kimera</AB_Chimera.label>
+  <AB_Chimera.description>Aslan, keçi ve yılan kuyruğunun vahşi melezi. Yakıcı alev püskürtebilen ölümcül yalnız avcı.</AB_Chimera.description>
+  <AB_Manticore.label>vahşi mantikor</AB_Manticore.label>
+  <AB_Manticore.description>Zehirli dikenler fırlatan akrep kuyruklu kanatlı aslan. Çölün en ölümcül pusu yırtıcılarından biridir.</AB_Manticore.description>
+  <AB_Basilisk.label>taş basiliski</AB_Basilisk.label>
+  <AB_Basilisk.description>Uyuşturan bakışlı ve zehirli ısırıklı ibikli sürüngen. Hem nemli çalılıklarda hem kavurucu kumlarda pusuya yatar.</AB_Basilisk.description>
+  <AB_Cockatrice.label>vahşi kokatris</AB_Cockatrice.label>
+  <AB_Cockatrice.description>Küçük ama son derece saldırgan yılan kuyruklu horoz. Sürü halindeyken kendinden çok büyük düşmanları devirebilir.</AB_Cockatrice.description>
+  <AB_Thunderbird.label>eter gök gürültüsü kuşu</AB_Thunderbird.label>
+  <AB_Thunderbird.description>Kanat çırpışları şimşek ve Vahşi Eter saçan devasa kartal. Kuzey bozkırları ve çayırlarda fırtınadan önce belirir.</AB_Thunderbird.description>
+  <AB_Hydra.label>eter hidrası</AB_Hydra.label>
+  <AB_Hydra.description>Şaşırtıcı yenilenme gücüne sahip üç başlı bataklık dehşeti. Simyacılar ve loncalar kanı için yüksek bedel öder.</AB_Hydra.description>
+  <AB_Roc.label>dev anka kuşu</AB_Roc.label>
+  <AB_Roc.description>Bir fili kaldırabilecek kadar büyük efsanevi kuş. Uçsuz bucaksız çöllerde yaşar; ganimetlerini almak tüm koloni için büyük bir başarıdır.</AB_Roc.description>
+  <AB_Hellhound.label>nekrotik cehennem tazısı</AB_Hellhound.label>
+  <AB_Hellhound.description>Tüten kaburgalı ve yanan gözlü acımasız nekrotik tazı. Mezarlıklar ve yanık topraklarda sürü halinde avlanır.</AB_Hellhound.description>
+  <AB_BarrowBear.label>höyük ayısı</AB_BarrowBear.label>
+  <AB_BarrowBear.description>Kadim höyüklerin zehirli sisini emmiş ağır ayı. Göğsünü ve omuzlarını soluk kemik plakalar korur.</AB_BarrowBear.description>
+  <AB_CarrionBeetle.label>nekrotik leş böceği</AB_CarrionBeetle.label>
+  <AB_CarrionBeetle.description>Köpek boyutunda parlak leş böceği. Taze ete çekilir ve cesetlere yumurta bırakır — sürü patlamadan bedenleri yakın.</AB_CarrionBeetle.description>
+  <AB_BoneStalker.label>kemik wendigosu</AB_BoneStalker.label>
+  <AB_BoneStalker.description>Kuzey taygasının sıska boynuzlu yırtıcısı. Tipi içinde sessizce süzülüp geride kalanları avlar.</AB_BoneStalker.description>
+  <AB_PlagueRaven.label>veba kuzgunu</AB_PlagueRaven.label>
+  <AB_PlagueRaven.description>Soluk kemik gagalı, tüylerinden yeşilimsi sis tüten büyük kuzgun. Sürüleri savaş alanlarına hızla iner.</AB_PlagueRaven.description>
+  <AB_GraveHyena.label>mezar sırtlanı</AB_GraveHyena.label>
+  <AB_GraveHyena.description>Gri benekli, dağınık yeleli korkak ama yüzsüz sürü sırtlanı. Leş yer ve yaralıları rahatsız eder.</AB_GraveHyena.description>
+  <AB_MireKelpie.label>boğulmuş kelpie</AB_MireKelpie.label>
+  <AB_MireKelpie.description>Siyah yosun gibi yeleli zayıf bataklık atı. Siste fark edilmesi zordur; dikkatsiz yolcuları balçığa çeker.</AB_MireKelpie.description>
+  <AB_Chupacabra.label>kan çupakabrası</AB_Chupacabra.label>
+  <AB_Chupacabra.description>Sürü kanıyla beslenen tüysüz, dikenli gece avcısı. Alçak çitlerden kolayca atlar ve sürüleri paniğe sürükler.</AB_Chupacabra.description>
+  <AB_BansheeMoth.label>banshee ölüm güvesi</AB_BansheeMoth.label>
+  <AB_BansheeMoth.description>Sırtında soluk kafatası deseni bulunan iri gece güvesi. Kanatları yakın düşmanları huzursuz eden kederli bir fısıltı yayar.</AB_BansheeMoth.description>
+  <AB_CryptCentipede.label>mahzen kırkayağı</AB_CryptCentipede.label>
+  <AB_CryptCentipede.description>Mağara ve bataklıklarda yaşayan zırhlı dev kırkayak. Çenelerinden zehir damlar ve larvaları leş içinde hızla olgunlaşır.</AB_CryptCentipede.description>
+  <AB_VoidStalker.label>hiçlik avcısı</AB_VoidStalker.label>
+  <AB_VoidStalker.description>Sırtında ikiz dokungaç bulunan altı bacaklı panter. Ateşli silahları şaşırtmak için ışığı büker ve kısa sıçrayışlarla saldırır.</AB_VoidStalker.description>
+  <AB_BeholderKin.label>hiçlik gözü</AB_BeholderKin.label>
+  <AB_BeholderKin.description>Tek dev gözlü ve sap tacına sahip süzülen küre. Odaklı Hiçlik ışınlarıyla düşmanları uzakta tutar.</AB_BeholderKin.description>
+  <AB_MimicCrab.label>yarık taklitçisi</AB_MimicCrab.label>
+  <AB_MimicCrab.description>Hiçlik rünleriyle kazılı eski bir sandığı taklit eden pusu şekil değiştiricisi. Av yaklaşınca aniden fırlar.</AB_MimicCrab.description>
+  <AB_NullSerpent.label>hiçlik yılanı</AB_NullSerpent.label>
+  <AB_NullSerpent.description>Yıldız benekli siyah pullarla kaplı devasa yılan. Çevresindeki eteri emerek ürkütücü bir sessizlik bırakır.</AB_NullSerpent.description>
+  <AB_RiftMantis.label>faz peygamberdevesi</AB_RiftMantis.label>
+  <AB_RiftMantis.description>Parıldayan tırpan bıçaklı uzun yırtıcı peygamberdevesi. Kısa atılışlarla hafif zırhları kolayca yarar.</AB_RiftMantis.description>
+  <AB_AstralJelly.label>hiçlik denizanası</AB_AstralJelly.label>
+  <AB_AstralJelly.description>Biyolüminesanslı dokungaçları sarkan sessiz uçan denizanası. Soğuk ovalar üzerinde süzülüp geceyi hafifçe aydınlatır.</AB_AstralJelly.description>
+  <AB_StarHound.label>hiçlik açı tazısı</AB_StarHound.label>
+  <AB_StarHound.description>Çenelerinde soğuk mavi ateş titreşen köşeli kristal tazı. Gerçeklikteki keskin yarıklardan çıkar.</AB_StarHound.description>
+  <AB_ShoggothSlime.label>uçurum balçığı</AB_ShoggothSlime.label>
+  <AB_ShoggothSlime.description>Gezinen gözlerle bezeli yanardöner kütle. Leşlerin üzerinde ağır ağır sürünür ve beslenince küçük balçıklara bölünür.</AB_ShoggothSlime.description>
+  <AB_WhisperSpider.label>hiçlik dokuyucusu</AB_WhisperSpider.label>
+  <AB_WhisperSpider.description>Karnında mor işaretler olan sessiz sekiz bacaklı dokuyucu. Hiçlik ipeği büyücü cüppeleri için üstün kumaş sağlar.</AB_WhisperSpider.description>
+  <AB_UmbralDrake.label>hiçlik ejderciği</AB_UmbralDrake.label>
+  <AB_UmbralDrake.description>Hiçliğin zirve yırtıcısı — gece gökyüzü renginde zarif kanatlı ejderha. Tutulma enerjisi fırlatır ve paha biçilmez ganimetler bırakır.</AB_UmbralDrake.description>
+</LanguageData>

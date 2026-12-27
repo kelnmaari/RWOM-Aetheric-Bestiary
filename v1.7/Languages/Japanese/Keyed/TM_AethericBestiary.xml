@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_OpenBestiary>図鑑を開く</TM_AB_OpenBestiary>
+  <TM_AB_OpenBestiaryDesc>50種のエーテル生物のドロップ、用途、繁殖方法、生息バイオーム、Wiki連携を確認します。</TM_AB_OpenBestiaryDesc>
+  <TM_AB_WindowTitle>エーテル図鑑（{0}種）</TM_AB_WindowTitle>
+  <TM_AB_FilterAll>すべて</TM_AB_FilterAll>
+  <TM_AB_Affinity_Pure>純粋</TM_AB_Affinity_Pure>
+  <TM_AB_Affinity_Anima>アニマ</TM_AB_Affinity_Anima>
+  <TM_AB_Affinity_Wild>野生</TM_AB_Affinity_Wild>
+  <TM_AB_Affinity_Necrotic>ネクロ</TM_AB_Affinity_Necrotic>
+  <TM_AB_Affinity_Void>ヴォイド</TM_AB_Affinity_Void>
+  <TM_AB_Repro_Viviparous>胎生</TM_AB_Repro_Viviparous>
+  <TM_AB_Repro_Oviparous>卵生</TM_AB_Repro_Oviparous>
+  <TM_AB_Repro_CorpseParasite>死体寄生</TM_AB_Repro_CorpseParasite>
+  <TM_AB_Repro_BuddingFission>出芽・分裂</TM_AB_Repro_BuddingFission>
+  <TM_AB_Repro_SporeBloom>胞子さや</TM_AB_Repro_SporeBloom>
+  <TM_AB_ReproNote_Viviparous>バニラRimWorldの妊娠システムで自然に出産します。</TM_AB_ReproNote_Viviparous>
+  <TM_AB_ReproNote_Oviparous>有精卵を産み、同種の幼体が孵化します。</TM_AB_ReproNote_Oviparous>
+  <TM_AB_ReproNote_CorpseParasite>近くの新鮮な死体に卵を産み付けます。孵化前に焼却・埋葬してください。</TM_AB_ReproNote_CorpseParasite>
+  <TM_AB_ReproNote_BuddingFission>満腹かつエーテルが十分にあると定期的に分裂・出芽します。</TM_AB_ReproNote_BuddingFission>
+  <TM_AB_ReproNote_SporeBloom>死亡時に生きた胞子さやを落とし、肥沃な土壌で発芽します。</TM_AB_ReproNote_SporeBloom>
+  <TM_AB_BodySize>体格</TM_AB_BodySize>
+  <TM_AB_PackSize>群れ規模</TM_AB_PackSize>
+  <TM_AB_OpenInWiki>Wikiで開く</TM_AB_OpenInWiki>
+  <TM_AB_SectionRepro>繁殖</TM_AB_SectionRepro>
+  <TM_AB_SectionDrops>解体・ドロップ</TM_AB_SectionDrops>
+  <TM_AB_SectionUses>用途</TM_AB_SectionUses>
+  <TM_AB_SectionBiomes>バイオーム（出現重み）</TM_AB_SectionBiomes>
+  <TM_AB_DropEgg>卵</TM_AB_DropEgg>
+  <TM_AB_UsesFallback>取引、料理、装備作成、ギルド依頼に使用。</TM_AB_UsesFallback>
+  <TM_AB_UseCook>料理に使用（通常・秘術コンロ）</TM_AB_UseCook>
+  <TM_AB_UseLeather>衣服・防具に加工（秘術耐性付き）</TM_AB_UseLeather>
+  <TM_AB_UseBones>クラフト・建築素材（大型の骨）</TM_AB_UseBones>
+  <TM_AB_UseTrade>RWoM: Aether Trade のギルド依頼対象</TM_AB_UseTrade>
+  <TM_AB_BiomesNone>希少 / MODバイオーム自動対応</TM_AB_BiomesNone>
+  <TM_AB_CorpseBroodInspect>寄生卵（{0}）：あと {1} 時間で孵化</TM_AB_CorpseBroodInspect>
+  <TM_AB_PodProgress>発芽進行度：{0}%</TM_AB_PodProgress>
+  <TM_AB_Encounter_Pure>純粋なエーテル生物。穏やかな草原や高地、明るい森によく現れる。</TM_AB_Encounter_Pure>
+  <TM_AB_Encounter_Anima>アニマに満ちた獣。古の林や生きた森、温暖な湿地に引き寄せられる。</TM_AB_Encounter_Anima>
+  <TM_AB_Encounter_Wild>荒々しいエーテルの捕食者。砂漠やツンドラ、嵐の平原などの過酷な地に棲む。</TM_AB_Encounter_Wild>
+  <TM_AB_Encounter_Necrotic>ネクロティック生物。沼地や寒冷な廃墟、新しい戦場を徘徊する。</TM_AB_Encounter_Necrotic>
+  <TM_AB_Encounter_Void>虚空の異形。洞窟や荒廃地、境界の薄い荒野から現れる。</TM_AB_Encounter_Void>
+</LanguageData>

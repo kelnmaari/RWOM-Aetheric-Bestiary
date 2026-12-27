@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_OpenBestiary>Yaratık Atlasını Aç</TM_AB_OpenBestiary>
+  <TM_AB_OpenBestiaryDesc>50 eterik yaratığın tüm ganimetlerini, kullanım alanlarını, üreme türünü, biyomlarını ve Wiki bağlantılarını inceleyin.</TM_AB_OpenBestiaryDesc>
+  <TM_AB_WindowTitle>Eterik Bestiary ({0} yaratık)</TM_AB_WindowTitle>
+  <TM_AB_FilterAll>Tümü</TM_AB_FilterAll>
+  <TM_AB_Affinity_Pure>Saf</TM_AB_Affinity_Pure>
+  <TM_AB_Affinity_Anima>Anima</TM_AB_Affinity_Anima>
+  <TM_AB_Affinity_Wild>Vahşi</TM_AB_Affinity_Wild>
+  <TM_AB_Affinity_Necrotic>Nekro</TM_AB_Affinity_Necrotic>
+  <TM_AB_Affinity_Void>Boşluk</TM_AB_Affinity_Void>
+  <TM_AB_Repro_Viviparous>Canlı doğum</TM_AB_Repro_Viviparous>
+  <TM_AB_Repro_Oviparous>Yumurtlama</TM_AB_Repro_Oviparous>
+  <TM_AB_Repro_CorpseParasite>Ceset paraziti</TM_AB_Repro_CorpseParasite>
+  <TM_AB_Repro_BuddingFission>Tomurcuklanma / bölünme</TM_AB_Repro_BuddingFission>
+  <TM_AB_Repro_SporeBloom>Spor kozası</TM_AB_Repro_SporeBloom>
+  <TM_AB_ReproNote_Viviparous>RimWorld'ün doğal gebelik sistemiyle canlı doğum yapar.</TM_AB_ReproNote_Viviparous>
+  <TM_AB_ReproNote_Oviparous>Aynı türe çıkan döllenmiş yumurtalar bırakır.</TM_AB_ReproNote_Oviparous>
+  <TM_AB_ReproNote_CorpseParasite>Yakındaki taze cesetlere yumurta bırakır; çıkmadan önce yakın veya gömün.</TM_AB_ReproNote_CorpseParasite>
+  <TM_AB_ReproNote_BuddingFission>Tok ve yeterli Eter varken düzenli olarak bölünür veya tomurcuklanır.</TM_AB_ReproNote_BuddingFission>
+  <TM_AB_ReproNote_SporeBloom>Ölünce verimli toprakta filizlenen canlı bir spor kozası düşürür.</TM_AB_ReproNote_SporeBloom>
+  <TM_AB_BodySize>Vücut boyutu</TM_AB_BodySize>
+  <TM_AB_PackSize>Sürü boyutu</TM_AB_PackSize>
+  <TM_AB_OpenInWiki>Wiki'de aç</TM_AB_OpenInWiki>
+  <TM_AB_SectionRepro>Üreme</TM_AB_SectionRepro>
+  <TM_AB_SectionDrops>Kasaplık ve Ganimet</TM_AB_SectionDrops>
+  <TM_AB_SectionUses>Kullanım Alanları</TM_AB_SectionUses>
+  <TM_AB_SectionBiomes>Biyomlar (doğma ağırlığı)</TM_AB_SectionBiomes>
+  <TM_AB_DropEgg>yumurta</TM_AB_DropEgg>
+  <TM_AB_UsesFallback>Ticaret, yemek, ekipman veya lonca sözleşmeleri.</TM_AB_UsesFallback>
+  <TM_AB_UseCook>Yemek yapımında kullanılır (normal ve Gizemli Ocak)</TM_AB_UseCook>
+  <TM_AB_UseLeather>Giyim ve zırh üretimi (Gizem Direnci ile)</TM_AB_UseLeather>
+  <TM_AB_UseBones>Üretim ve yapı malzemesi (büyük kemik)</TM_AB_UseBones>
+  <TM_AB_UseTrade>RWoM: Aether Trade lonca sözleşmelerinde kabul edilir</TM_AB_UseTrade>
+  <TM_AB_BiomesNone>Nadir / mod biyomları için yedek</TM_AB_BiomesNone>
+  <TM_AB_CorpseBroodInspect>Parazit yumurtası ({0}): {1} saat sonra çıkar</TM_AB_CorpseBroodInspect>
+  <TM_AB_PodProgress>Filizlenme ilerlemesi: %{0}</TM_AB_PodProgress>
+  <TM_AB_Encounter_Pure>Saf Eter faunası. Sakin çayırlarda, yaylalarda ve aydınlık ormanlarda dolaşır.</TM_AB_Encounter_Pure>
+  <TM_AB_Encounter_Anima>Anima uyumlu yaratıklar. Kadim korulara, canlı ormanlara ve ılık bataklıklara çekilir.</TM_AB_Encounter_Anima>
+  <TM_AB_Encounter_Wild>Vahşi Eter yırtıcıları. Çöllerde, tundrada, fırtınalı ovalarda ve çetin doğada avlanır.</TM_AB_Encounter_Wild>
+  <TM_AB_Encounter_Necrotic>Nekrotik yaratıklar. Bataklıklarda, soğuk harabelerde ve yeni savaş alanlarında kol gezer.</TM_AB_Encounter_Necrotic>
+  <TM_AB_Encounter_Void>Hiçlik anomalileri. Mağaralardan, yaralı topraklardan ve ince perdeli yabanlardan çıkar.</TM_AB_Encounter_Void>
+</LanguageData>

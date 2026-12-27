@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_OpenBestiary>Open Bestiary</TM_AB_OpenBestiary>
+  <TM_AB_OpenBestiaryDesc>Inspect all 50 Aetheric creatures, their drops, crafting/guild uses, reproduction modes, and wiki entries.</TM_AB_OpenBestiaryDesc>
+  <TM_AB_WindowTitle>Aetheric Bestiary ({0} creatures)</TM_AB_WindowTitle>
+  <TM_AB_FilterAll>All</TM_AB_FilterAll>
+  <TM_AB_Affinity_Pure>Pure</TM_AB_Affinity_Pure>
+  <TM_AB_Affinity_Anima>Anima</TM_AB_Affinity_Anima>
+  <TM_AB_Affinity_Wild>Wild</TM_AB_Affinity_Wild>
+  <TM_AB_Affinity_Necrotic>Necrotic</TM_AB_Affinity_Necrotic>
+  <TM_AB_Affinity_Void>Void</TM_AB_Affinity_Void>
+  <TM_AB_Repro_Viviparous>Live birth</TM_AB_Repro_Viviparous>
+  <TM_AB_Repro_Oviparous>Egg-laying</TM_AB_Repro_Oviparous>
+  <TM_AB_Repro_CorpseParasite>Corpse parasite</TM_AB_Repro_CorpseParasite>
+  <TM_AB_Repro_BuddingFission>Budding / fission</TM_AB_Repro_BuddingFission>
+  <TM_AB_Repro_SporeBloom>Spore pod</TM_AB_Repro_SporeBloom>
+  <TM_AB_ReproNote_Viviparous>Gives live birth naturally using RimWorld gestation.</TM_AB_ReproNote_Viviparous>
+  <TM_AB_ReproNote_Oviparous>Lays fertilized species eggs that hatch into matching offspring.</TM_AB_ReproNote_Oviparous>
+  <TM_AB_ReproNote_CorpseParasite>Implants brood eggs into fresh nearby corpses; destroy or burn corpses before they hatch.</TM_AB_ReproNote_CorpseParasite>
+  <TM_AB_ReproNote_BuddingFission>Periodically buds or divides into offspring when fed and surrounded by Aether.</TM_AB_ReproNote_BuddingFission>
+  <TM_AB_ReproNote_SporeBloom>Drops a living spore pod on death that sprouts into a young hound on fertile soil.</TM_AB_ReproNote_SporeBloom>
+  <TM_AB_BodySize>Body size</TM_AB_BodySize>
+  <TM_AB_PackSize>Group size</TM_AB_PackSize>
+  <TM_AB_OpenInWiki>Open in Wiki</TM_AB_OpenInWiki>
+  <TM_AB_SectionRepro>Reproduction</TM_AB_SectionRepro>
+  <TM_AB_SectionDrops>Butchery &amp; Drops</TM_AB_SectionDrops>
+  <TM_AB_SectionUses>Used For</TM_AB_SectionUses>
+  <TM_AB_SectionBiomes>Biomes (spawn weight)</TM_AB_SectionBiomes>
+  <TM_AB_DropEgg>egg</TM_AB_DropEgg>
+  <TM_AB_UsesFallback>Trade, cooking, apparel, or guild contracts.</TM_AB_UsesFallback>
+  <TM_AB_UseCook>Cooked into meals (vanilla &amp; Arcane Stove)</TM_AB_UseCook>
+  <TM_AB_UseLeather>Tailored into apparel &amp; armor (with Arcane Resistance)</TM_AB_UseLeather>
+  <TM_AB_UseBones>Crafting &amp; construction material (large/colossal bone)</TM_AB_UseBones>
+  <TM_AB_UseTrade>Accepted in RWoM: Aether Trade guild contracts</TM_AB_UseTrade>
+  <TM_AB_BiomesNone>Rare / modded-biome fallback</TM_AB_BiomesNone>
+  <TM_AB_CorpseBroodInspect>Parasite brood ({0}): hatches in {1} h</TM_AB_CorpseBroodInspect>
+  <TM_AB_PodProgress>Sprouting progress: {0}%</TM_AB_PodProgress>
+  <TM_AB_Encounter_Pure>Pure Aether fauna. Commonly roams serene meadows, highlands, and bright forests.</TM_AB_Encounter_Pure>
+  <TM_AB_Encounter_Anima>Anima-aligned beasts. Drawn to ancient groves, living forests, and warm marshes.</TM_AB_Encounter_Anima>
+  <TM_AB_Encounter_Wild>Wild Aether predators. Hunts in deserts, tundra, stormy plains, and harsh wilderness.</TM_AB_Encounter_Wild>
+  <TM_AB_Encounter_Necrotic>Necrotic creatures. Haunts swamps, bogs, cold ruins, and fresh battlefields.</TM_AB_Encounter_Necrotic>
+  <TM_AB_Encounter_Void>Void anomalies. Emerges from caverns, scarlands, and thin-veil wilderness.</TM_AB_Encounter_Void>
+</LanguageData>

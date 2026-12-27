@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_BestiaryStand.label>aetheric bestiary stand</TM_AB_BestiaryStand.label>
+  <TM_AB_BestiaryStand.description>A compact 1x1 scholar's lectern cataloging all 50 Aetheric creatures, their drops, crafting and guild contract uses, reproduction modes, and links to the internal RWoM Grimoire Wiki.</TM_AB_BestiaryStand.description>
+  <TM_AB_Meat_Pure.label>pure aether meat</TM_AB_Meat_Pure.label>
+  <TM_AB_Meat_Pure.description>Light, shimmering meat from creatures infused with Pure Aether.</TM_AB_Meat_Pure.description>
+  <TM_AB_Meat_Anima.label>anima meat</TM_AB_Meat_Anima.label>
+  <TM_AB_Meat_Anima.description>Vitalizing meat from forest and life-spirit creatures.</TM_AB_Meat_Anima.description>
+  <TM_AB_Meat_Wild.label>wild-beast meat</TM_AB_Meat_Wild.label>
+  <TM_AB_Meat_Wild.description>Dense, gamey meat from storm and dragon-kin beasts.</TM_AB_Meat_Wild.description>
+  <TM_AB_Meat_Necrotic.label>tainted grave meat</TM_AB_Meat_Necrotic.label>
+  <TM_AB_Meat_Necrotic.description>Dark, pungent flesh harvested from necrotic beasts. Best cooked thoroughly.</TM_AB_Meat_Necrotic.description>
+  <TM_AB_Meat_Void.label>void flesh</TM_AB_Meat_Void.label>
+  <TM_AB_Meat_Void.description>Cold, faintly shimmering flesh from aberrations of the Void.</TM_AB_Meat_Void.description>
+  <TM_AB_Hide_Pure.label>pure aether hide</TM_AB_Hide_Pure.label>
+  <TM_AB_Hide_Pure.description>Silken pale hide infused with Pure Aether.</TM_AB_Hide_Pure.description>
+  <TM_AB_Hide_Anima.label>anima pelt</TM_AB_Hide_Anima.label>
+  <TM_AB_Hide_Anima.description>Supple living-tinted pelt prized by druids and wardens.</TM_AB_Hide_Anima.description>
+  <TM_AB_Hide_Wild_Scales.label>wild-wyrm scales</TM_AB_Hide_Wild_Scales.label>
+  <TM_AB_Hide_Wild_Scales.description>Tough overlapping scales shed by dragons, drakes, and hydras.</TM_AB_Hide_Wild_Scales.description>
+  <TM_AB_Hide_Necrotic_Chitin.label>necrotic chitin</TM_AB_Hide_Necrotic_Chitin.label>
+  <TM_AB_Hide_Necrotic_Chitin.description>Rigid dark chitin harvested from tomb insects and undead beasts.</TM_AB_Hide_Necrotic_Chitin.description>
+  <TM_AB_Hide_Void_Scales.label>void scales</TM_AB_Hide_Void_Scales.label>
+  <TM_AB_Hide_Void_Scales.description>Starless, light-drinking scales from Void horrors and dragonets.</TM_AB_Hide_Void_Scales.description>
+  <TM_AB_AetherBone.label>heavy aether bone</TM_AB_AetherBone.label>
+  <TM_AB_AetherBone.description>Dense bone from large or colossal mythic beasts.</TM_AB_AetherBone.description>
+  <TM_AB_Trophy_Pure.label>pure aether crest</TM_AB_Trophy_Pure.label>
+  <TM_AB_Trophy_Pure.description>Radiant feather, pearl, or crest from a Pure Aether creature.</TM_AB_Trophy_Pure.description>
+  <TM_AB_Trophy_Anima.label>anima heartwood shard</TM_AB_Trophy_Anima.label>
+  <TM_AB_Trophy_Anima.description>Living botanical or spirit relic gathered from Anima beasts.</TM_AB_Trophy_Anima.description>
+  <TM_AB_Trophy_Wild.label>wild tempest gland</TM_AB_Trophy_Wild.label>
+  <TM_AB_Trophy_Wild.description>Volatile fang, quill, or venom gland from a Wild monster.</TM_AB_Trophy_Wild.description>
+  <TM_AB_Trophy_Necrotic.label>grave-bound relic</TM_AB_Trophy_Necrotic.label>
+  <TM_AB_Trophy_Necrotic.description>Cursed bead, ichor, or resin prized by necromancers and guilds.</TM_AB_Trophy_Necrotic.description>
+  <TM_AB_Trophy_Void.label>void anomaly core</TM_AB_Trophy_Void.label>
+  <TM_AB_Trophy_Void.description>Shifting shard torn from an entity of the Void.</TM_AB_Trophy_Void.description>
+  <TM_AB_UnicornHorn.label>unicorn horn</TM_AB_UnicornHorn.label>
+  <TM_AB_UnicornHorn.description>A spiral pearlescent horn that radiates calming Pure Aether.</TM_AB_UnicornHorn.description>
+  <TM_AB_PhoenixAsh.label>phoenix ash vial</TM_AB_PhoenixAsh.label>
+  <TM_AB_PhoenixAsh.description>Warm crimson-gold ash from an Anima Phoenix.</TM_AB_PhoenixAsh.description>
+  <TM_AB_HydraBlood.label>hydra blood vial</TM_AB_HydraBlood.label>
+  <TM_AB_HydraBlood.description>Potent regenerative ichor sought by alchemists and guilds.</TM_AB_HydraBlood.description>
+  <TM_AB_VoidSilk.label>void silk</TM_AB_VoidSilk.label>
+  <TM_AB_VoidSilk.description>Weightless star-flecked silk spun by a Void Weaver.</TM_AB_VoidSilk.description>
+  <TM_AB_DragonHeart.label>eclipse dragon heart</TM_AB_DragonHeart.label>
+  <TM_AB_DragonHeart.description>A cold, resonant heart taken from a Void Dragonet.</TM_AB_DragonHeart.description>
+  <TM_AB_MandrakePod.label>mandragora spore pod</TM_AB_MandrakePod.label>
+  <TM_AB_MandrakePod.description>Sprouts into a Mandragora Hound on fertile soil.</TM_AB_MandrakePod.description>
+  <TM_AB_Egg_AB_Griffin.label>skybound griffin egg (fert.)</TM_AB_Egg_AB_Griffin.label>
+  <TM_AB_Egg_AB_Griffin.description>Fertilized egg of a skybound griffin. Incubates into a young creature.</TM_AB_Egg_AB_Griffin.description>
+  <TM_AB_Egg_AB_Hippogriff.label>aether hippogriff egg (fert.)</TM_AB_Egg_AB_Hippogriff.label>
+  <TM_AB_Egg_AB_Hippogriff.description>Fertilized egg of a aether hippogriff. Incubates into a young creature.</TM_AB_Egg_AB_Hippogriff.description>
+  <TM_AB_Egg_AB_Simurgh.label>aether simurgh egg (fert.)</TM_AB_Egg_AB_Simurgh.label>
+  <TM_AB_Egg_AB_Simurgh.description>Fertilized egg of a aether simurgh. Incubates into a young creature.</TM_AB_Egg_AB_Simurgh.description>
+  <TM_AB_Egg_AB_Alkonost.label>dawn alkonost egg (fert.)</TM_AB_Egg_AB_Alkonost.label>
+  <TM_AB_Egg_AB_Alkonost.description>Fertilized egg of a dawn alkonost. Incubates into a young creature.</TM_AB_Egg_AB_Alkonost.description>
+  <TM_AB_Egg_AB_Phoenix.label>anima phoenix egg (fert.)</TM_AB_Egg_AB_Phoenix.label>
+  <TM_AB_Egg_AB_Phoenix.description>Fertilized egg of a anima phoenix. Incubates into a young creature.</TM_AB_Egg_AB_Phoenix.description>
+  <TM_AB_Egg_AB_TurtleIsland.label>grove tortoise egg (fert.)</TM_AB_Egg_AB_TurtleIsland.label>
+  <TM_AB_Egg_AB_TurtleIsland.description>Fertilized egg of a grove tortoise. Incubates into a young creature.</TM_AB_Egg_AB_TurtleIsland.description>
+  <TM_AB_Egg_AB_SirinOwl.label>anima owlbear egg (fert.)</TM_AB_Egg_AB_SirinOwl.label>
+  <TM_AB_Egg_AB_SirinOwl.description>Fertilized egg of a anima owlbear. Incubates into a young creature.</TM_AB_Egg_AB_SirinOwl.description>
+  <TM_AB_Egg_AB_Wyvern.label>wild wyvern egg (fert.)</TM_AB_Egg_AB_Wyvern.label>
+  <TM_AB_Egg_AB_Wyvern.description>Fertilized egg of a wild wyvern. Incubates into a young creature.</TM_AB_Egg_AB_Wyvern.description>
+  <TM_AB_Egg_AB_Drake.label>ember drake egg (fert.)</TM_AB_Egg_AB_Drake.label>
+  <TM_AB_Egg_AB_Drake.description>Fertilized egg of a ember drake. Incubates into a young creature.</TM_AB_Egg_AB_Drake.description>
+  <TM_AB_Egg_AB_FrostWyrm.label>frost lindworm egg (fert.)</TM_AB_Egg_AB_FrostWyrm.label>
+  <TM_AB_Egg_AB_FrostWyrm.description>Fertilized egg of a frost lindworm. Incubates into a young creature.</TM_AB_Egg_AB_FrostWyrm.description>
+  <TM_AB_Egg_AB_Basilisk.label>stone basilisk egg (fert.)</TM_AB_Egg_AB_Basilisk.label>
+  <TM_AB_Egg_AB_Basilisk.description>Fertilized egg of a stone basilisk. Incubates into a young creature.</TM_AB_Egg_AB_Basilisk.description>
+  <TM_AB_Egg_AB_Cockatrice.label>wild cockatrice egg (fert.)</TM_AB_Egg_AB_Cockatrice.label>
+  <TM_AB_Egg_AB_Cockatrice.description>Fertilized egg of a wild cockatrice. Incubates into a young creature.</TM_AB_Egg_AB_Cockatrice.description>
+  <TM_AB_Egg_AB_Thunderbird.label>aether thunderbird egg (fert.)</TM_AB_Egg_AB_Thunderbird.label>
+  <TM_AB_Egg_AB_Thunderbird.description>Fertilized egg of a aether thunderbird. Incubates into a young creature.</TM_AB_Egg_AB_Thunderbird.description>
+  <TM_AB_Egg_AB_Hydra.label>aether hydra egg (fert.)</TM_AB_Egg_AB_Hydra.label>
+  <TM_AB_Egg_AB_Hydra.description>Fertilized egg of a aether hydra. Incubates into a young creature.</TM_AB_Egg_AB_Hydra.description>
+  <TM_AB_Egg_AB_Roc.label>giant roc egg (fert.)</TM_AB_Egg_AB_Roc.label>
+  <TM_AB_Egg_AB_Roc.description>Fertilized egg of a giant roc. Incubates into a young creature.</TM_AB_Egg_AB_Roc.description>
+  <TM_AB_Egg_AB_PlagueRaven.label>plague raven egg (fert.)</TM_AB_Egg_AB_PlagueRaven.label>
+  <TM_AB_Egg_AB_PlagueRaven.description>Fertilized egg of a plague raven. Incubates into a young creature.</TM_AB_Egg_AB_PlagueRaven.description>
+  <TM_AB_Egg_AB_NullSerpent.label>null serpent egg (fert.)</TM_AB_Egg_AB_NullSerpent.label>
+  <TM_AB_Egg_AB_NullSerpent.description>Fertilized egg of a null serpent. Incubates into a young creature.</TM_AB_Egg_AB_NullSerpent.description>
+  <TM_AB_Egg_AB_UmbralDrake.label>void dragonet egg (fert.)</TM_AB_Egg_AB_UmbralDrake.label>
+  <TM_AB_Egg_AB_UmbralDrake.description>Fertilized egg of a void dragonet. Incubates into a young creature.</TM_AB_Egg_AB_UmbralDrake.description>
+  <AB_Pegasus.label>aether pegasus</AB_Pegasus.label>
+  <AB_Pegasus.description>A winged steed born in streams of Pure Aether. Prefers open meadows and rarely attacks first, soaring to strike with its hooves when defending its herd.</AB_Pegasus.description>
+  <AB_Unicorn.label>lumen unicorn</AB_Unicorn.label>
+  <AB_Unicorn.description>A rare beast whose spiral horn purifies water and slows Aether corruption nearby. Appears in pairs in quiet forests; shy, yet dangerous in melee.</AB_Unicorn.description>
+  <AB_Griffin.label>skybound griffin</AB_Griffin.label>
+  <AB_Griffin.description>A mighty predator with a lion's body and an eagle's head that nests on rocky ledges. Guards its territory in small pairs, prized by guilds for sturdy hide and feathers.</AB_Griffin.description>
+  <AB_Hippogriff.label>aether hippogriff</AB_Hippogriff.label>
+  <AB_Hippogriff.description>A gentler kin of the griffin, easier to tame and well suited as a swift caravan mount. Thrives across temperate grasslands.</AB_Hippogriff.description>
+  <AB_Kirin.label>qilin / kirin</AB_Kirin.label>
+  <AB_Kirin.description>A noble creature bearing stag antlers and carp scales. Its presence heralds pure Aether nearby; its hooves leave barely a trace on the earth.</AB_Kirin.description>
+  <AB_Simurgh.label>aether simurgh</AB_Simurgh.label>
+  <AB_Simurgh.description>An ancient giant bird with a peacock tail fan and a radiant breast. Resists ordinary gunfire well; its feathers are woven into masterwork robes.</AB_Simurgh.description>
+  <AB_SleipnirColt.label>riftstrider steed</AB_SleipnirColt.label>
+  <AB_SleipnirColt.description>Descendant of the mythic eight-legged steed, able to cross snow and shallows without slowing. An extraordinarily enduring mount.</AB_SleipnirColt.description>
+  <AB_StarFox.label>celestial kitsune</AB_StarFox.label>
+  <AB_StarFox.description>A cunning multi-tailed fox tipped with Aetheric wisps. Hunts small game and vanishes swiftly at the first sign of danger.</AB_StarFox.description>
+  <AB_Alkonost.label>dawn alkonost</AB_Alkonost.label>
+  <AB_Alkonost.description>A bird of paradise with softly glowing wings. Its song calms nearby animals and colonists, while its feathers are prized for enchantments.</AB_Alkonost.description>
+  <AB_AetherManta.label>cloud manta</AB_AetherManta.label>
+  <AB_AetherManta.description>A graceful Aetheric ray that glides above open fields like a manta beneath the sea. Feeds on thin Pure Aether and rarely fights.</AB_AetherManta.description>
+  <AB_LeshyStag.label>anima leshy-stag</AB_LeshyStag.label>
+  <AB_LeshyStag.description>A stately forest stag whose antlers sprout green shoots and tiny glowing mushrooms. Its presence subtly encourages nearby plants to grow.</AB_LeshyStag.description>
+  <AB_Jackalope.label>aether jackalope</AB_Jackalope.label>
+  <AB_Jackalope.description>A nimble long-eared rabbit crowned with miniature antlers. Breeds quickly, tames easily as livestock, and yields soft fur.</AB_Jackalope.description>
+  <AB_Phoenix.label>anima phoenix</AB_Phoenix.label>
+  <AB_Phoenix.description>A sacred bird of living flame. Upon death it leaves behind a warm ash egg (with a long rebirth cooldown) and is prized by healers for its down.</AB_Phoenix.description>
+  <AB_Sphinx.label>sun-anima sphinx</AB_Sphinx.label>
+  <AB_Sphinx.description>A winged lion with a regal profile and calm gaze. Basks upon desert dunes by day and attacks only those who trespass on its domain.</AB_Sphinx.description>
+  <AB_DryadBoar.label>briarback boar</AB_DryadBoar.label>
+  <AB_DryadBoar.description>A stocky boar crested with living bark and curling vines. Uncovers truffles and roots eagerly and bowls foes over when provoked.</AB_DryadBoar.description>
+  <AB_MandrakeHound.label>mandragora hound</AB_MandrakeHound.label>
+  <AB_MandrakeHound.description>A canine construct woven from living roots, leaves, and yellow buds. Runs in packs and drops a spore pod and prized root on death.</AB_MandrakeHound.description>
+  <AB_TurtleIsland.label>grove tortoise</AB_TurtleIsland.label>
+  <AB_TurtleIsland.description>A vast, peaceful tortoise carrying a miniature grove on its back. Immensely durable; its heavy plates forge sturdy armor and shields.</AB_TurtleIsland.description>
+  <AB_SirinOwl.label>anima owlbear</AB_SirinOwl.label>
+  <AB_SirinOwl.description>A massive owl-bear hybrid nesting in deep boreal woods. Fierce and territorial, capable of shattering armor with a single swipe.</AB_SirinOwl.description>
+  <AB_MoonHare.label>jade moon-hare</AB_MoonHare.label>
+  <AB_MoonHare.description>A graceful translucent hare with jade eyes. Beneath the full moon it gathers drops of Aetheric dew valued by alchemists.</AB_MoonHare.description>
+  <AB_SelkieSeal.label>tide selkie-otter</AB_SelkieSeal.label>
+  <AB_SelkieSeal.description>A playful coastal-marsh beast that glides effortlessly through water and mud. Its pelt makes peerless cloaks against rain and cold.</AB_SelkieSeal.description>
+  <AB_Wyvern.label>wild wyvern</AB_Wyvern.label>
+  <AB_Wyvern.description>A two-legged winged reptile sporting a venomous tail stinger. Circles arid badlands and preys upon wandering herds.</AB_Wyvern.description>
+  <AB_Drake.label>ember drake</AB_Drake.label>
+  <AB_Drake.description>A wingless four-legged dragon that breathes bolts of Wild Aether. Unfazed by heat and leaves scorched tracks across battlefields.</AB_Drake.description>
+  <AB_FrostWyrm.label>frost lindworm</AB_FrostWyrm.label>
+  <AB_FrostWyrm.description>A long wingless serpent-dragon of the frozen north that burrows through snowdrifts seeking warmth. Its scales are treasured for cold protection.</AB_FrostWyrm.description>
+  <AB_Chimera.label>wild chimera</AB_Chimera.label>
+  <AB_Chimera.description>A ferocious hybrid of lion, goat, and serpent tail. A deadly solitary hunter capable of unleashing searing blasts.</AB_Chimera.description>
+  <AB_Manticore.label>wild manticore</AB_Manticore.label>
+  <AB_Manticore.description>A winged tawny lion with a scorpion tail that flings barbed venomous quills. One of the deadliest ambush predators of the desert.</AB_Manticore.description>
+  <AB_Basilisk.label>stone basilisk</AB_Basilisk.label>
+  <AB_Basilisk.description>A crested reptile with a numbing gaze and a toxic bite. Lurks in damp thickets and sun-baked sands alike.</AB_Basilisk.description>
+  <AB_Cockatrice.label>wild cockatrice</AB_Cockatrice.label>
+  <AB_Cockatrice.description>A small yet fiercely aggressive rooster-serpent with a razor crest. In flocks, cockatrices can peck down much larger foes.</AB_Cockatrice.description>
+  <AB_Thunderbird.label>aether thunderbird</AB_Thunderbird.label>
+  <AB_Thunderbird.description>A colossal eagle whose wingbeats crackle with arcs of lightning and Wild Aether. Appears ahead of storms across northern wastes and prairies.</AB_Thunderbird.description>
+  <AB_Hydra.label>aether hydra</AB_Hydra.label>
+  <AB_Hydra.description>A three-headed swamp horror with staggering regeneration. Alchemists and guilds pay dearly for vials of its potent blood.</AB_Hydra.description>
+  <AB_Roc.label>giant roc</AB_Roc.label>
+  <AB_Roc.description>A legendary bird big enough to lift an elephant. Haunts vast deserts; claiming its trophies is a feat for an entire colony.</AB_Roc.description>
+  <AB_Hellhound.label>necrotic hellhound</AB_Hellhound.label>
+  <AB_Hellhound.description>A vicious necrotic hound with smoldering ribs and burning eyes. Hunts in packs across graveyards and scorched scarlands.</AB_Hellhound.description>
+  <AB_BarrowBear.label>barrow-bear</AB_BarrowBear.label>
+  <AB_BarrowBear.description>A heavy bear steeped in the miasma of ancient barrows. Pale bone plates armor its chest and hunched shoulders.</AB_BarrowBear.description>
+  <AB_CarrionBeetle.label>necrotic carrion beetle</AB_CarrionBeetle.label>
+  <AB_CarrionBeetle.description>A glossy scavenger beetle the size of a hound. Drawn to fresh flesh, it implants eggs in corpses — burn bodies before a swarm erupts.</AB_CarrionBeetle.description>
+  <AB_BoneStalker.label>hollow wendigo</AB_BoneStalker.label>
+  <AB_BoneStalker.description>A gaunt antlered predator of the northern taiga. Stalks silently through blizzards, preying upon stragglers.</AB_BoneStalker.description>
+  <AB_PlagueRaven.label>plague raven</AB_PlagueRaven.label>
+  <AB_PlagueRaven.description>A large raven with a pale bone beak and faint greenish mist drifting off its plumage. Flocks descend swiftly on battlefields.</AB_PlagueRaven.description>
+  <AB_GraveHyena.label>ghoul hyena</AB_GraveHyena.label>
+  <AB_GraveHyena.description>A cowardly yet brazen pack hyena with patchy grey hide and a ragged mane. Scavenges carrion and worries the wounded.</AB_GraveHyena.description>
+  <AB_MireKelpie.label>drowned kelpie</AB_MireKelpie.label>
+  <AB_MireKelpie.description>A gaunt marsh horse draped in black weed-like hair. Hard to spot through fog, dragging careless travelers beneath the mire.</AB_MireKelpie.description>
+  <AB_Chupacabra.label>blood chupacabra</AB_Chupacabra.label>
+  <AB_Chupacabra.description>A hairless spined nocturnal hunter that feeds on livestock blood. Bounds effortlessly over low fences and panics herds.</AB_Chupacabra.description>
+  <AB_BansheeMoth.label>banshee death-moth</AB_BansheeMoth.label>
+  <AB_BansheeMoth.description>A large night moth marked with a pale skull across its back. Its wings emit a faint mournful whisper that unnerves nearby foes.</AB_BansheeMoth.description>
+  <AB_CryptCentipede.label>crypt scolopendra</AB_CryptCentipede.label>
+  <AB_CryptCentipede.description>An armored giant scolopendra haunting caves and bogs. Its mandibles drip toxin, and its brood matures rapidly inside carrion.</AB_CryptCentipede.description>
+  <AB_VoidStalker.label>void displacer</AB_VoidStalker.label>
+  <AB_VoidStalker.description>A six-legged panther sporting twin dorsal tentacles. Warps light around its frame to spoil gunfire and closes distance in blinking leaps.</AB_VoidStalker.description>
+  <AB_BeholderKin.label>void eye-beast</AB_BeholderKin.label>
+  <AB_BeholderKin.description>A floating sphere bearing a single massive eye and a crown of stalks. Keeps enemies at bay with focused beams of Void energy.</AB_BeholderKin.description>
+  <AB_MimicCrab.label>rift mimic</AB_MimicCrab.label>
+  <AB_MimicCrab.description>An ambush shapeshifter resembling an old crate or chest etched with Void runes. Lunges suddenly when prey draws near.</AB_MimicCrab.description>
+  <AB_NullSerpent.label>null serpent</AB_NullSerpent.label>
+  <AB_NullSerpent.description>A colossal serpent clad in black star-flecked scales. Absorbs ambient Aether in its wake, leaving eerie silence behind.</AB_NullSerpent.description>
+  <AB_RiftMantis.label>phase mantis</AB_RiftMantis.label>
+  <AB_RiftMantis.description>A tall predatory mantis wielding shimmering scythe-blades. Dashes briefly between strikes, slicing easily through light armor.</AB_RiftMantis.description>
+  <AB_AstralJelly.label>void jelly</AB_AstralJelly.label>
+  <AB_AstralJelly.description>A silent hovering jellyfish trailing bioluminescent tendrils. Drifts lazily over cold plains, casting a soft nocturnal glow.</AB_AstralJelly.description>
+  <AB_StarHound.label>void angle-hound</AB_StarHound.label>
+  <AB_StarHound.description>An angular crystalline hound with cold blue fire flickering within its jaws. Steps out of sharp rifts in reality.</AB_StarHound.description>
+  <AB_ShoggothSlime.label>abyssal ooze</AB_ShoggothSlime.label>
+  <AB_ShoggothSlime.description>An iridescent mass dotted with wandering eyes. Creeps slowly over carrion and splits into smaller oozes when well fed.</AB_ShoggothSlime.description>
+  <AB_WhisperSpider.label>void weaver</AB_WhisperSpider.label>
+  <AB_WhisperSpider.description>A silent eight-legged weaver with violet markings across its abdomen. Its Void silk makes superlative cloth for arcane robes.</AB_WhisperSpider.description>
+  <AB_UmbralDrake.label>void dragonet</AB_UmbralDrake.label>
+  <AB_UmbralDrake.description>An apex predator of the Void — a sleek winged dragon painted like the midnight sky. Hurls bolts of eclipse energy and yields priceless trophies.</AB_UmbralDrake.description>
+</LanguageData>

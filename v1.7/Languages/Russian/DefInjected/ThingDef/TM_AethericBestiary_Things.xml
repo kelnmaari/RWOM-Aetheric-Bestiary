@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AB_BestiaryStand.label>эфирный бестиарий</TM_AB_BestiaryStand.label>
+  <TM_AB_BestiaryStand.description>Компактная кафедра 1×1 со справочником всех 50 эфирных существ: дроп, применение ресурсов, размножение, биомы и ссылка на внутреннюю Вики RWoM.</TM_AB_BestiaryStand.description>
+  <TM_AB_Meat_Pure.label>эфирное мясо (чистое)</TM_AB_Meat_Pure.label>
+  <TM_AB_Meat_Pure.description>Лёгкое переливающееся мясо существ, пропитанных чистым эфиром.</TM_AB_Meat_Pure.description>
+  <TM_AB_Meat_Anima.label>мясо анимы</TM_AB_Meat_Anima.label>
+  <TM_AB_Meat_Anima.description>Бодрящее мясо лесных созданий и духов жизни.</TM_AB_Meat_Anima.description>
+  <TM_AB_Meat_Wild.label>мясо дикого зверя</TM_AB_Meat_Wild.label>
+  <TM_AB_Meat_Wild.description>Плотное пряное мясо штормовых зверей и родичей драконов.</TM_AB_Meat_Wild.description>
+  <TM_AB_Meat_Necrotic.label>некротическое мясо</TM_AB_Meat_Necrotic.label>
+  <TM_AB_Meat_Necrotic.description>Тёмное едкое мясо некротических тварей. Лучше тщательно прожаривать.</TM_AB_Meat_Necrotic.description>
+  <TM_AB_Meat_Void.label>пустотная плоть</TM_AB_Meat_Void.label>
+  <TM_AB_Meat_Void.description>Холодная, тускло мерцающая плоть аберраций Пустоты.</TM_AB_Meat_Void.description>
+  <TM_AB_Hide_Pure.label>шкура чистого эфира</TM_AB_Hide_Pure.label>
+  <TM_AB_Hide_Pure.description>Шелковистая светлая шкура, пропитанная чистым эфиром.</TM_AB_Hide_Pure.description>
+  <TM_AB_Hide_Anima.label>шкура анимы</TM_AB_Hide_Anima.label>
+  <TM_AB_Hide_Anima.description>Эластичная шкура с живым оттенком, ценимая друидами и стражами.</TM_AB_Hide_Anima.description>
+  <TM_AB_Hide_Wild_Scales.label>чешуя дикого ящера</TM_AB_Hide_Wild_Scales.label>
+  <TM_AB_Hide_Wild_Scales.description>Прочная черепитчатая чешуя драконов, дрейков и гидр.</TM_AB_Hide_Wild_Scales.description>
+  <TM_AB_Hide_Necrotic_Chitin.label>некротический хитин</TM_AB_Hide_Necrotic_Chitin.label>
+  <TM_AB_Hide_Necrotic_Chitin.description>Жёсткий тёмный хитин могильных насекомых и нежити.</TM_AB_Hide_Necrotic_Chitin.description>
+  <TM_AB_Hide_Void_Scales.label>пустотная чешуя</TM_AB_Hide_Void_Scales.label>
+  <TM_AB_Hide_Void_Scales.description>Поглощающая свет чешуя ужасов Пустоты и теневых драконидов.</TM_AB_Hide_Void_Scales.description>
+  <TM_AB_AetherBone.label>эфирная кость</TM_AB_AetherBone.label>
+  <TM_AB_AetherBone.description>Плотная кость крупных и исполинских мифических существ.</TM_AB_AetherBone.description>
+  <TM_AB_Trophy_Pure.label>трофей чистого эфира</TM_AB_Trophy_Pure.label>
+  <TM_AB_Trophy_Pure.description>Сияющее перо, жемчужина или гребень существа чистого эфира.</TM_AB_Trophy_Pure.description>
+  <TM_AB_Trophy_Anima.label>трофей анимы</TM_AB_Trophy_Anima.label>
+  <TM_AB_Trophy_Anima.description>Живой растительный или духовный трофей зверей анимы.</TM_AB_Trophy_Anima.description>
+  <TM_AB_Trophy_Wild.label>трофей дикого эфира</TM_AB_Trophy_Wild.label>
+  <TM_AB_Trophy_Wild.description>Нестабильный клык, шип или ядовитая железа дикого монстра.</TM_AB_Trophy_Wild.description>
+  <TM_AB_Trophy_Necrotic.label>некротический трофей</TM_AB_Trophy_Necrotic.label>
+  <TM_AB_Trophy_Necrotic.description>Проклятая бусина, ихор или смола, ценимая некромантами и гильдиями.</TM_AB_Trophy_Necrotic.description>
+  <TM_AB_Trophy_Void.label>пустотный трофей</TM_AB_Trophy_Void.label>
+  <TM_AB_Trophy_Void.description>Мерцающий осколок, вырванный из сущности Пустоты.</TM_AB_Trophy_Void.description>
+  <TM_AB_UnicornHorn.label>рог единорога</TM_AB_UnicornHorn.label>
+  <TM_AB_UnicornHorn.description>Витой перламутровый рог, излучающий умиротворяющий чистый эфир.</TM_AB_UnicornHorn.description>
+  <TM_AB_PhoenixAsh.label>пепел феникса</TM_AB_PhoenixAsh.label>
+  <TM_AB_PhoenixAsh.description>Тёплый багряно-золотой пепел феникса анимы.</TM_AB_PhoenixAsh.description>
+  <TM_AB_HydraBlood.label>кровь гидры</TM_AB_HydraBlood.label>
+  <TM_AB_HydraBlood.description>Мощный регенерирующий ихор, ценимый алхимиками и гильдиями.</TM_AB_HydraBlood.description>
+  <TM_AB_VoidSilk.label>пустотный шёлк</TM_AB_VoidSilk.label>
+  <TM_AB_VoidSilk.description>Невесомый звёздчатый шёлк, сплетённый шепчущим пауком.</TM_AB_VoidSilk.description>
+  <TM_AB_DragonHeart.label>сердце затмения</TM_AB_DragonHeart.label>
+  <TM_AB_DragonHeart.description>Холодное гулкое сердце теневого драконида.</TM_AB_DragonHeart.description>
+  <TM_AB_MandrakePod.label>споровый стручок мандрагоры</TM_AB_MandrakePod.label>
+  <TM_AB_MandrakePod.description>Прорастает в корень-гончую на плодородной почве.</TM_AB_MandrakePod.description>
+  <TM_AB_Egg_AB_Griffin.label>яйцо (небесный грифон)</TM_AB_Egg_AB_Griffin.label>
+  <TM_AB_Egg_AB_Griffin.description>Оплодотворённое яйцо существа «небесный грифон». Вылупляется в детёныша.</TM_AB_Egg_AB_Griffin.description>
+  <TM_AB_Egg_AB_Hippogriff.label>яйцо (гиппогриф)</TM_AB_Egg_AB_Hippogriff.label>
+  <TM_AB_Egg_AB_Hippogriff.description>Оплодотворённое яйцо существа «гиппогриф». Вылупляется в детёныша.</TM_AB_Egg_AB_Hippogriff.description>
+  <TM_AB_Egg_AB_Simurgh.label>яйцо (симург)</TM_AB_Egg_AB_Simurgh.label>
+  <TM_AB_Egg_AB_Simurgh.description>Оплодотворённое яйцо существа «симург». Вылупляется в детёныша.</TM_AB_Egg_AB_Simurgh.description>
+  <TM_AB_Egg_AB_Alkonost.label>яйцо (алконост)</TM_AB_Egg_AB_Alkonost.label>
+  <TM_AB_Egg_AB_Alkonost.description>Оплодотворённое яйцо существа «алконост». Вылупляется в детёныша.</TM_AB_Egg_AB_Alkonost.description>
+  <TM_AB_Egg_AB_Phoenix.label>яйцо (феникс)</TM_AB_Egg_AB_Phoenix.label>
+  <TM_AB_Egg_AB_Phoenix.description>Оплодотворённое яйцо существа «феникс». Вылупляется в детёныша.</TM_AB_Egg_AB_Phoenix.description>
+  <TM_AB_Egg_AB_TurtleIsland.label>яйцо (панцирный тортойз)</TM_AB_Egg_AB_TurtleIsland.label>
+  <TM_AB_Egg_AB_TurtleIsland.description>Оплодотворённое яйцо существа «панцирный тортойз». Вылупляется в детёныша.</TM_AB_Egg_AB_TurtleIsland.description>
+  <TM_AB_Egg_AB_SirinOwl.label>яйцо (совомедведь)</TM_AB_Egg_AB_SirinOwl.label>
+  <TM_AB_Egg_AB_SirinOwl.description>Оплодотворённое яйцо существа «совомедведь». Вылупляется в детёныша.</TM_AB_Egg_AB_SirinOwl.description>
+  <TM_AB_Egg_AB_Wyvern.label>яйцо (штормовая виверна)</TM_AB_Egg_AB_Wyvern.label>
+  <TM_AB_Egg_AB_Wyvern.description>Оплодотворённое яйцо существа «штормовая виверна». Вылупляется в детёныша.</TM_AB_Egg_AB_Wyvern.description>
+  <TM_AB_Egg_AB_Drake.label>яйцо (огненный дрейк)</TM_AB_Egg_AB_Drake.label>
+  <TM_AB_Egg_AB_Drake.description>Оплодотворённое яйцо существа «огненный дрейк». Вылупляется в детёныша.</TM_AB_Egg_AB_Drake.description>
+  <TM_AB_Egg_AB_FrostWyrm.label>яйцо (ледяной линдворм)</TM_AB_Egg_AB_FrostWyrm.label>
+  <TM_AB_Egg_AB_FrostWyrm.description>Оплодотворённое яйцо существа «ледяной линдворм». Вылупляется в детёныша.</TM_AB_Egg_AB_FrostWyrm.description>
+  <TM_AB_Egg_AB_Basilisk.label>яйцо (василиск)</TM_AB_Egg_AB_Basilisk.label>
+  <TM_AB_Egg_AB_Basilisk.description>Оплодотворённое яйцо существа «василиск». Вылупляется в детёныша.</TM_AB_Egg_AB_Basilisk.description>
+  <TM_AB_Egg_AB_Cockatrice.label>яйцо (кокатрис)</TM_AB_Egg_AB_Cockatrice.label>
+  <TM_AB_Egg_AB_Cockatrice.description>Оплодотворённое яйцо существа «кокатрис». Вылупляется в детёныша.</TM_AB_Egg_AB_Cockatrice.description>
+  <TM_AB_Egg_AB_Thunderbird.label>яйцо (громовая птица)</TM_AB_Egg_AB_Thunderbird.label>
+  <TM_AB_Egg_AB_Thunderbird.description>Оплодотворённое яйцо существа «громовая птица». Вылупляется в детёныша.</TM_AB_Egg_AB_Thunderbird.description>
+  <TM_AB_Egg_AB_Hydra.label>яйцо (болотная гидра)</TM_AB_Egg_AB_Hydra.label>
+  <TM_AB_Egg_AB_Hydra.description>Оплодотворённое яйцо существа «болотная гидра». Вылупляется в детёныша.</TM_AB_Egg_AB_Hydra.description>
+  <TM_AB_Egg_AB_Roc.label>яйцо (птица рух)</TM_AB_Egg_AB_Roc.label>
+  <TM_AB_Egg_AB_Roc.description>Оплодотворённое яйцо существа «птица рух». Вылупляется в детёныша.</TM_AB_Egg_AB_Roc.description>
+  <TM_AB_Egg_AB_PlagueRaven.label>яйцо (чумной ворон)</TM_AB_Egg_AB_PlagueRaven.label>
+  <TM_AB_Egg_AB_PlagueRaven.description>Оплодотворённое яйцо существа «чумной ворон». Вылупляется в детёныша.</TM_AB_Egg_AB_PlagueRaven.description>
+  <TM_AB_Egg_AB_NullSerpent.label>яйцо (змей безмолвия)</TM_AB_Egg_AB_NullSerpent.label>
+  <TM_AB_Egg_AB_NullSerpent.description>Оплодотворённое яйцо существа «змей безмолвия». Вылупляется в детёныша.</TM_AB_Egg_AB_NullSerpent.description>
+  <TM_AB_Egg_AB_UmbralDrake.label>яйцо (теневой драконид)</TM_AB_Egg_AB_UmbralDrake.label>
+  <TM_AB_Egg_AB_UmbralDrake.description>Оплодотворённое яйцо существа «теневой драконид». Вылупляется в детёныша.</TM_AB_Egg_AB_UmbralDrake.description>
+  <AB_Pegasus.label>эфирный пегас</AB_Pegasus.label>
+  <AB_Pegasus.description>Крылатый жеребец, рождённый в потоках чистого эфира. Предпочитает открытые поля и редко нападает первым, но при защите стада взмывает и атакует копытами.</AB_Pegasus.description>
+  <AB_Unicorn.label>светлорогий единорог</AB_Unicorn.label>
+  <AB_Unicorn.description>Редчайший зверь, чей витой рог очищает воду и замедляет порчу эфира вокруг. Появляется парами в тихих лесах, пуглив, но опасен в ближнем бою.</AB_Unicorn.description>
+  <AB_Griffin.label>небесный грифон</AB_Griffin.label>
+  <AB_Griffin.description>Могучий хищник с телом льва и головой орла, вьющий гнёзда на уступах. Охраняет территорию стайками по 1–2 особи, ценится гильдиями за прочную кожу и перья.</AB_Griffin.description>
+  <AB_Hippogriff.label>гиппогриф</AB_Hippogriff.label>
+  <AB_Hippogriff.description>Более миролюбивый родич грифона: легче приручается и подходит в качестве быстрого караванного скакуна. Легко уживается в умеренных лугах.</AB_Hippogriff.description>
+  <AB_Kirin.label>эфирный цилинь</AB_Kirin.label>
+  <AB_Kirin.description>Благородное создание с оленьими рогами и чешуёй карпа. Его появление сулит чистый эфир рядом; копыта почти не оставляют следов на земле.</AB_Kirin.description>
+  <AB_Simurgh.label>симург</AB_Simurgh.label>
+  <AB_Simurgh.description>Древняя гигантская птица с хвостом павлина и сияющей грудью. Почти неуязвима к обычной стрельбе, но перья используются в лучших артефактных мантиях.</AB_Simurgh.description>
+  <AB_SleipnirColt.label>восьминогий жеребец</AB_SleipnirColt.label>
+  <AB_SleipnirColt.description>Потомок мифического восьминогого коня, способный бежать по снегу и мелководью без замедления. Исключительно выносливый ездовой зверь.</AB_SleipnirColt.description>
+  <AB_StarFox.label>звёздный кицунэ</AB_StarFox.label>
+  <AB_StarFox.description>Хитрый многохвостый лис с эфирными огнями на кончиках хвостов. Охотится на мелкую дичь и мгновенно убегает при опасности.</AB_StarFox.description>
+  <AB_Alkonost.label>алконост</AB_Alkonost.label>
+  <AB_Alkonost.description>Райская птица с мягким свечением на крыльях. Её пение успокаивает животных и колонистов неподалёку, а перья идут на зачарования.</AB_Alkonost.description>
+  <AB_AetherManta.label>эфирный скат</AB_AetherManta.label>
+  <AB_AetherManta.description>Парящий над полями эфирный скат, напоминающий морского манту. Питается разрежённым чистым эфиром и редко вступает в бой.</AB_AetherManta.description>
+  <AB_LeshyStag.label>олень лешего</AB_LeshyStag.label>
+  <AB_LeshyStag.description>Статный лесной олень, на чьих рогах растут зелёные побеги и мелкие светящиеся грибы. Своим присутствием ускоряет рост растений рядом.</AB_LeshyStag.description>
+  <AB_Jackalope.label>рогатый кролик</AB_Jackalope.label>
+  <AB_Jackalope.description>Юркий длинноухий кролик с миниатюрными оленьими рожками. Быстро плодится, легко приручается как фермерское животное и даёт хороший мех.</AB_Jackalope.description>
+  <AB_Phoenix.label>феникс</AB_Phoenix.label>
+  <AB_Phoenix.description>Священная огненно-жизненная птица. После гибели оставляет тёплое яйцо из пепла (с длительным восстановлением) и ценится лекарями за целебный пух.</AB_Phoenix.description>
+  <AB_Sphinx.label>сфинкс</AB_Sphinx.label>
+  <AB_Sphinx.description>Крылатый лев с царственным профилем и спокойным взглядом. Днём греется на барханах; атакует только тех, кто нарушает его территорию.</AB_Sphinx.description>
+  <AB_DryadBoar.label>эфирный кабан</AB_DryadBoar.label>
+  <AB_DryadBoar.description>Коренастый кабан с гребнем из живой коры и лоз. Отлично роет трюфели и корни, при агрессии сбивает врагов тараном.</AB_DryadBoar.description>
+  <AB_MandrakeHound.label>корень-гончая</AB_MandrakeHound.label>
+  <AB_MandrakeHound.description>Собакоподобный конструкт из живых корней, листьев и жёлтых бутонов. Бегает стаей, а после смерти роняет семенной стручок и ценный корень.</AB_MandrakeHound.description>
+  <AB_TurtleIsland.label>панцирный тортойз</AB_TurtleIsland.label>
+  <AB_TurtleIsland.description>Огромная мирная черепаха с миниатюрной рощей на спине. Чрезвычайно живуча — её прочные пластины идут на тяжёлые доспехи и щиты.</AB_TurtleIsland.description>
+  <AB_SirinOwl.label>совомедведь</AB_SirinOwl.label>
+  <AB_SirinOwl.description>Массивный гибрид совы и медведя, гнездящийся в глухих борах. Резкий и территориальный хищник с мощным ударом лапы.</AB_SirinOwl.description>
+  <AB_MoonHare.label>лунный заяц</AB_MoonHare.label>
+  <AB_MoonHare.description>Изящный полусветящийся заяц с нефритовыми глазами. В полнолуние выделяет капли эфирной росы, полезной в алхимии.</AB_MoonHare.description>
+  <AB_SelkieSeal.label>селки-выдра</AB_SelkieSeal.label>
+  <AB_SelkieSeal.description>Игривый прибрежно-болотный зверь, легко скользящий по воде и грязи. Из его шкуры шьют лучшие плащи от дождя и холода.</AB_SelkieSeal.description>
+  <AB_Wyvern.label>штормовая виверна</AB_Wyvern.label>
+  <AB_Wyvern.description>Двуногий крылатый ящер с ядовитым жалом на хвосте. Кружит над засушливыми пустошами и охотится на стада животных.</AB_Wyvern.description>
+  <AB_Drake.label>огненный дрейк</AB_Drake.label>
+  <AB_Drake.description>Бескрылый четвероногий дракон, выдыхающий сгустки дикого эфира. Не боится жары и оставляет раскалённые следы в бою.</AB_Drake.description>
+  <AB_FrostWyrm.label>ледяной линдворм</AB_FrostWyrm.label>
+  <AB_FrostWyrm.description>Длинный бескрылый змеедракон севера, прорывающий сугробы в поисках тепла. Его чешуя ценится на вес золота за защиту от холода.</AB_FrostWyrm.description>
+  <AB_Chimera.label>химера</AB_Chimera.label>
+  <AB_Chimera.description>Свирепый гибрид льва, козла и змеиного хвоста. Крайне опасный одиночный хищник с мощной огненной атакой.</AB_Chimera.description>
+  <AB_Manticore.label>мантикора</AB_Manticore.label>
+  <AB_Manticore.description>Крылатый рыжий лев со скорпионьим хвостом, метающим ядовитые иглы. Один из самых коварных хищников пустынь.</AB_Manticore.description>
+  <AB_Basilisk.label>василиск</AB_Basilisk.label>
+  <AB_Basilisk.description>Гребнистый ящер с парализующим взглядом и токсичным укусом. Обитает в сырых зарослях и песках.</AB_Basilisk.description>
+  <AB_Cockatrice.label>кокатрис</AB_Cockatrice.label>
+  <AB_Cockatrice.description>Маленький, но крайне задиристый петух с хвостом змеи и острым гребнем. Стаей способен заклевать крупного противника.</AB_Cockatrice.description>
+  <AB_Thunderbird.label>громовая птица</AB_Thunderbird.label>
+  <AB_Thunderbird.description>Исполинский орёл, чьи взмахи порождают разряды электричества и дикого эфира. Встречается перед бурями на севере и в прериях.</AB_Thunderbird.description>
+  <AB_Hydra.label>болотная гидра</AB_Hydra.label>
+  <AB_Hydra.description>Трёхглавый болотный монстр с невероятной скоростью регенерации. Кровь гидры чрезвычайно востребована алхимиками и гильдиями.</AB_Hydra.description>
+  <AB_Roc.label>птица рух</AB_Roc.label>
+  <AB_Roc.description>Легендарная птица размером с дом, способная унести слона. Появляется в бескрайних пустынях; добыть её трофеи — подвиг для целой колонии.</AB_Roc.description>
+  <AB_Hellhound.label>цербер-гончая</AB_Hellhound.label>
+  <AB_Hellhound.description>Злобный некротический пёс с тлеющими рёбрами и горящими глазами. Охотится стаями по кладбищам и выжженным землям.</AB_Hellhound.description>
+  <AB_BarrowBear.label>курганный медведь</AB_BarrowBear.label>
+  <AB_BarrowBear.description>Тяжёлый медведь, пропитанный миазмами древних курганов. Его грудь и плечи покрыты побелевшими костяными пластинами.</AB_BarrowBear.description>
+  <AB_CarrionBeetle.label>трупный скарабей</AB_CarrionBeetle.label>
+  <AB_CarrionBeetle.description>Блестящий падальщик размером с собаку. Чует свежую плоть и откладывает яйца прямо в трупы — если не сжечь тело, рой разрастётся.</AB_CarrionBeetle.description>
+  <AB_BoneStalker.label>костяной вендиго</AB_BoneStalker.label>
+  <AB_BoneStalker.description>Тощий рогатый хищник северной тайги. Бесшумно крадётся сквозь пургу и охотится на отбившихся путников.</AB_BoneStalker.description>
+  <AB_PlagueRaven.label>чумной ворон</AB_PlagueRaven.label>
+  <AB_PlagueRaven.description>Крупный ворон с бледным костяным клювом и зеленоватым туманом вокруг перьев. Стаи слетаются к полям сражений.</AB_PlagueRaven.description>
+  <AB_GraveHyena.label>могильная гиена</AB_GraveHyena.label>
+  <AB_GraveHyena.description>Трусливая, но наглая стайная гиена с обнажённой гривой и серыми пятнами. Питается падалью и атакует раненых.</AB_GraveHyena.description>
+  <AB_MireKelpie.label>болотный келпи</AB_MireKelpie.label>
+  <AB_MireKelpie.description>Тощая болотная лошадь с гривой из чёрных водорослей. Малозаметна в тумане и затягивает жертв в трясину.</AB_MireKelpie.description>
+  <AB_Chupacabra.label>чупакабра</AB_Chupacabra.label>
+  <AB_Chupacabra.description>Бесшёрстный шипастый ночной хищник, питающийся кровью скота. Легко прыгает через низкие заборы и пугает стада.</AB_Chupacabra.description>
+  <AB_BansheeMoth.label>мотылёк-плакальщик</AB_BansheeMoth.label>
+  <AB_BansheeMoth.description>Крупный ночной мотылёк с узором черепа на спине. Его крылья издают глухой жалобный шёпот, снижая настроение врагов рядом.</AB_BansheeMoth.description>
+  <AB_CryptCentipede.label>склеповая сколопендра</AB_CryptCentipede.label>
+  <AB_CryptCentipede.description>Длинная бронированная сколопендра, обитающая в пещерах и топях. Жала пропитывают добычу ядом, а кладка быстро созревает в падали.</AB_CryptCentipede.description>
+  <AB_VoidStalker.label>пустотный ловчий</AB_VoidStalker.label>
+  <AB_VoidStalker.description>Шестиногая пантера с двумя щупальцами на спине. Искажает свет вокруг себя, снижая точность стрелков, и атакует короткими прыжками.</AB_VoidStalker.description>
+  <AB_BeholderKin.label>око пустоты</AB_BeholderKin.label>
+  <AB_BeholderKin.description>Левитирующий шар с одним огромным глазом и короной тонких стеблей. Удерживает врагов на дистанции лучами пустотной энергии.</AB_BeholderKin.description>
+  <AB_MimicCrab.label>рунный мимик</AB_MimicCrab.label>
+  <AB_MimicCrab.description>Хищный зверь-оборотень, притворяющийся ящиком или старым сундуком с пустотными рунами. Резко бросается при приближении.</AB_MimicCrab.description>
+  <AB_NullSerpent.label>змей безмолвия</AB_NullSerpent.label>
+  <AB_NullSerpent.description>Колоссальный змей из чёрной чешуи с белыми пятнами, похожими на звёзды. Поглощает окружающий эфир и приносит звенящую тишину.</AB_NullSerpent.description>
+  <AB_RiftMantis.label>пустотный богомол</AB_RiftMantis.label>
+  <AB_RiftMantis.description>Высокий хищный богомол с мерцающими серповидными клинками. В атаке делает короткие рывки и быстро рассекает слабую броню.</AB_RiftMantis.description>
+  <AB_AstralJelly.label>астральная медуза</AB_AstralJelly.label>
+  <AB_AstralJelly.description>Безмолвная парящая медуза со светящимися щупальцами. Медленно дрейфует над холодными равнинами, мягко освещая ночь.</AB_AstralJelly.description>
+  <AB_StarHound.label>гончая тиндала</AB_StarHound.label>
+  <AB_StarHound.description>Сухой, почти гранёный зверь с кристаллическим позвоночником и голодным синим пламенем в пасти. Появляется из резких разломов.</AB_StarHound.description>
+  <AB_ShoggothSlime.label>пустотный слизень</AB_ShoggothSlime.label>
+  <AB_ShoggothSlime.description>Переливающаяся масса с десятком блуждающих глаз. Медленно ползёт, поглощая падаль, и делится на две мелкие особи.</AB_ShoggothSlime.description>
+  <AB_WhisperSpider.label>шепчущий паук</AB_WhisperSpider.label>
+  <AB_WhisperSpider.description>Бесшумный восьминогий ткач с фиолетовыми узорами на брюшке. Его пустотный шёлк — превосходная ткань для мантий.</AB_WhisperSpider.description>
+  <AB_UmbralDrake.label>теневой драконид</AB_UmbralDrake.label>
+  <AB_UmbralDrake.description>Вершинный хищник Пустоты — изящный крылатый дракон цвета ночного неба. Выстреливает сгустками затмения и оставляет ценнейшие трофеи.</AB_UmbralDrake.description>
+</LanguageData>

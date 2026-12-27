@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="TM_AB_MeatBase" ParentName="OrganicProductBase" Abstract="True">
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Meat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>2.8</MarketValue>
+      <Mass>0.03</Mass>
+      <Nutrition>0.05</Nutrition>
+    </statBases>
+    <ingestible>
+      <foodType>Meat</foodType>
+      <preferability>RawBad</preferability>
+      <ingestEffect>EatMeat</ingestEffect>
+      <ingestSound>RawMeat_Eat</ingestSound>
+      <tasteThought>AteRawFood</tasteThought>
+    </ingestible>
+    <thingCategories>
+      <li>MeatRaw</li>
+    </thingCategories>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>2.5</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_MeatBase">
+    <defName>TM_AB_Meat_Pure</defName>
+    <label>pure aether meat</label>
+    <description>Light, shimmering meat from creatures infused with Pure Aether.</description>
+    <graphicData><color>(188,238,244)</color></graphicData>
+    <statBases><MarketValue>3.4</MarketValue></statBases>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_MeatBase">
+    <defName>TM_AB_Meat_Anima</defName>
+    <label>anima meat</label>
+    <description>Vitalizing meat from forest and life-spirit creatures.</description>
+    <graphicData><color>(178,230,170)</color></graphicData>
+    <statBases><MarketValue>3.2</MarketValue></statBases>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_MeatBase">
+    <defName>TM_AB_Meat_Wild</defName>
+    <label>wild-beast meat</label>
+    <description>Dense, gamey meat from storm and dragon-kin beasts.</description>
+    <graphicData><color>(232,174,132)</color></graphicData>
+    <statBases><MarketValue>3.0</MarketValue></statBases>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_MeatBase">
+    <defName>TM_AB_Meat_Necrotic</defName>
+    <label>tainted grave meat</label>
+    <description>Dark, pungent flesh harvested from necrotic beasts. Best cooked thoroughly.</description>
+    <graphicData><color>(170,152,196)</color></graphicData>
+    <statBases><MarketValue>2.2</MarketValue></statBases>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_MeatBase">
+    <defName>TM_AB_Meat_Void</defName>
+    <label>void flesh</label>
+    <description>Cold, faintly shimmering flesh from aberrations of the Void.</description>
+    <graphicData><color>(194,142,232)</color></graphicData>
+    <statBases><MarketValue>3.6</MarketValue></statBases>
+  </ThingDef>
+  <ThingDef Name="TM_AB_HideBase" ParentName="LeatherBase" Abstract="True">
+    <statBases>
+      <MarketValue>4.5</MarketValue>
+      <StuffPower_Armor_Sharp>0.95</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.36</StuffPower_Armor_Blunt>
+      <StuffPower_Armor_Heat>0.55</StuffPower_Armor_Heat>
+      <StuffPower_Insulation_Cold>18</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>18</StuffPower_Insulation_Heat>
+    </statBases>
+    <stuffProps>
+      <categories><li>Leathery</li></categories>
+      <commonality>0.02</commonality>
+    </stuffProps>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_HideBase">
+    <defName>TM_AB_Hide_Pure</defName>
+    <label>pure aether hide</label>
+    <description>Silken pale hide infused with Pure Aether.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Hide</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(208,242,248)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>5.6</MarketValue>
+      <StuffPower_Armor_Sharp>1.02</StuffPower_Armor_Sharp>
+      <TM_StuffPower_ArcaneResistance>0.22</TM_StuffPower_ArcaneResistance>
+    </statBases>
+    <stuffProps><color>(208,242,248)</color></stuffProps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_HideBase">
+    <defName>TM_AB_Hide_Anima</defName>
+    <label>anima pelt</label>
+    <description>Supple living-tinted pelt prized by druids and wardens.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Hide</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(146,196,136)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>5.0</MarketValue>
+      <StuffPower_Armor_Sharp>0.96</StuffPower_Armor_Sharp>
+      <TM_StuffPower_ArcaneResistance>0.16</TM_StuffPower_ArcaneResistance>
+    </statBases>
+    <stuffProps><color>(146,196,136)</color></stuffProps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_HideBase">
+    <defName>TM_AB_Hide_Wild_Scales</defName>
+    <label>wild-wyrm scales</label>
+    <description>Tough overlapping scales shed by dragons, drakes, and hydras.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Scales</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(196,128,88)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>7.2</MarketValue>
+      <StuffPower_Armor_Sharp>1.28</StuffPower_Armor_Sharp>
+      <TM_StuffPower_ArcaneResistance>0.26</TM_StuffPower_ArcaneResistance>
+    </statBases>
+    <stuffProps><color>(196,128,88)</color></stuffProps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_HideBase">
+    <defName>TM_AB_Hide_Necrotic_Chitin</defName>
+    <label>necrotic chitin</label>
+    <description>Rigid dark chitin harvested from tomb insects and undead beasts.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Chitin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(122,102,150)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>5.4</MarketValue>
+      <StuffPower_Armor_Sharp>1.18</StuffPower_Armor_Sharp>
+      <TM_StuffPower_ArcaneResistance>0.2</TM_StuffPower_ArcaneResistance>
+    </statBases>
+    <stuffProps><color>(122,102,150)</color></stuffProps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_HideBase">
+    <defName>TM_AB_Hide_Void_Scales</defName>
+    <label>void scales</label>
+    <description>Starless, light-drinking scales from Void horrors and dragonets.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Scales</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(128,82,168)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>8.0</MarketValue>
+      <StuffPower_Armor_Sharp>1.32</StuffPower_Armor_Sharp>
+      <TM_StuffPower_ArcaneResistance>0.34</TM_StuffPower_ArcaneResistance>
+    </statBases>
+    <stuffProps><color>(128,82,168)</color></stuffProps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_AetherBone</defName>
+    <label>heavy aether bone</label>
+    <description>Dense, faintly resonant bone taken from large or colossal mythic beasts. Valued by builders, craftsmen, and guild traders.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_AetherBone</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(236,230,214)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>3.8</MarketValue>
+      <Mass>0.4</Mass>
+      <MaxHitPoints>140</MaxHitPoints>
+      <StuffPower_Armor_Sharp>0.75</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.55</StuffPower_Armor_Blunt>
+    </statBases>
+    <stuffProps>
+      <categories><li>Woody</li></categories>
+      <color>(236,230,214)</color>
+      <commonality>0.01</commonality>
+    </stuffProps>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_Trophy_Pure</defName>
+    <label>pure aether crest</label>
+    <description>Radiant feather, pearl, or crest from a Pure Aether creature.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Trophy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(130,235,245)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>65</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_Trophy_Anima</defName>
+    <label>anima heartwood shard</label>
+    <description>Living botanical or spirit relic gathered from Anima beasts.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Trophy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(132,226,128)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>60</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_Trophy_Wild</defName>
+    <label>wild tempest gland</label>
+    <description>Volatile fang, quill, or venom gland from a Wild monster.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Trophy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(245,152,82)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>75</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_Trophy_Necrotic</defName>
+    <label>grave-bound relic</label>
+    <description>Cursed bead, ichor, or resin prized by necromancers and guilds.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Trophy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(168,128,214)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>70</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_Trophy_Void</defName>
+    <label>void anomaly core</label>
+    <description>Shifting shard torn from an entity of the Void.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Trophy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(208,108,250)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>90</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_UnicornHorn</defName>
+    <label>unicorn horn</label>
+    <description>A spiral pearlescent horn that radiates calming Pure Aether.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_UnicornHorn</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(248,244,228)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>240</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_PhoenixAsh</defName>
+    <label>phoenix ash vial</label>
+    <description>Warm crimson-gold ash from an Anima Phoenix.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_PhoenixAsh</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(255,176,92)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>180</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_HydraBlood</defName>
+    <label>hydra blood vial</label>
+    <description>Potent regenerative ichor sought by alchemists and guilds.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_PhoenixAsh</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(96,204,118)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>150</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_VoidSilk</defName>
+    <label>void silk</label>
+    <description>Weightless star-flecked silk spun by a Void Weaver.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Chitin</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(164,122,224)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>18</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AB_DragonHeart</defName>
+    <label>eclipse dragon heart</label>
+    <description>A cold, resonant heart taken from a Void Dragonet.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Trophy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(154,68,210)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>380</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>TM_AB_MandrakePod</defName>
+    <label>mandragora spore pod</label>
+    <description>A living knotted seed pod dropped by a Mandragora Hound. Left on fertile soil, it sprouts into a young hound in roughly 3 days.</description>
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_MandrakePod</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Rare</tickerType>
+    <statBases>
+      <MarketValue>35</MarketValue>
+      <Mass>0.5</Mass>
+      <Nutrition>0.25</Nutrition>
+    </statBases>
+    <thingCategories><li>ResourcesRaw</li></thingCategories>
+    <comps>
+      <li Class="TorannMagic.AethericBestiary.CompProperties_MandrakePod">
+        <pawnKindDefName>AB_MandrakeHound</pawnKindDefName>
+        <sproutTicks>180000</sproutTicks>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef Name="TM_AB_EggBase" ParentName="EggFertBase" Abstract="True">
+    <graphicData>
+      <texPath>Things/Item/Bestiary/TM_AB_Egg</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>55</MarketValue>
+      <Mass>0.8</Mass>
+    </statBases>
+    <tradeTags><li>ExoticMisc</li></tradeTags>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Griffin</defName>
+    <label>skybound griffin egg (fert.)</label>
+    <description>Fertilized egg of a Skybound Griffin. Incubates into a young creature.</description>
+    <graphicData><color>(160,228,238)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Griffin</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Hippogriff</defName>
+    <label>aether hippogriff egg (fert.)</label>
+    <description>Fertilized egg of a Aether Hippogriff. Incubates into a young creature.</description>
+    <graphicData><color>(160,228,238)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Hippogriff</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Simurgh</defName>
+    <label>aether simurgh egg (fert.)</label>
+    <description>Fertilized egg of a Aether Simurgh. Incubates into a young creature.</description>
+    <graphicData><color>(160,228,238)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Simurgh</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Alkonost</defName>
+    <label>dawn alkonost egg (fert.)</label>
+    <description>Fertilized egg of a Dawn Alkonost. Incubates into a young creature.</description>
+    <graphicData><color>(160,228,238)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Alkonost</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Phoenix</defName>
+    <label>anima phoenix egg (fert.)</label>
+    <description>Fertilized egg of a Anima Phoenix. Incubates into a young creature.</description>
+    <graphicData><color>(156,220,148)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Phoenix</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_TurtleIsland</defName>
+    <label>grove tortoise egg (fert.)</label>
+    <description>Fertilized egg of a Grove Tortoise. Incubates into a young creature.</description>
+    <graphicData><color>(156,220,148)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_TurtleIsland</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_SirinOwl</defName>
+    <label>anima owlbear egg (fert.)</label>
+    <description>Fertilized egg of a Anima Owlbear. Incubates into a young creature.</description>
+    <graphicData><color>(156,220,148)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_SirinOwl</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Wyvern</defName>
+    <label>wild wyvern egg (fert.)</label>
+    <description>Fertilized egg of a Wild Wyvern. Incubates into a young creature.</description>
+    <graphicData><color>(230,158,108)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Wyvern</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Drake</defName>
+    <label>ember drake egg (fert.)</label>
+    <description>Fertilized egg of a Ember Drake. Incubates into a young creature.</description>
+    <graphicData><color>(230,158,108)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Drake</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_FrostWyrm</defName>
+    <label>frost lindworm egg (fert.)</label>
+    <description>Fertilized egg of a Frost Lindworm. Incubates into a young creature.</description>
+    <graphicData><color>(230,158,108)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_FrostWyrm</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Basilisk</defName>
+    <label>stone basilisk egg (fert.)</label>
+    <description>Fertilized egg of a Stone Basilisk. Incubates into a young creature.</description>
+    <graphicData><color>(230,158,108)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Basilisk</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Cockatrice</defName>
+    <label>wild cockatrice egg (fert.)</label>
+    <description>Fertilized egg of a Wild Cockatrice. Incubates into a young creature.</description>
+    <graphicData><color>(230,158,108)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Cockatrice</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Thunderbird</defName>
+    <label>aether thunderbird egg (fert.)</label>
+    <description>Fertilized egg of a Aether Thunderbird. Incubates into a young creature.</description>
+    <graphicData><color>(230,158,108)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Thunderbird</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Hydra</defName>
+    <label>aether hydra egg (fert.)</label>
+    <description>Fertilized egg of a Aether Hydra. Incubates into a young creature.</description>
+    <graphicData><color>(230,158,108)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Hydra</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_Roc</defName>
+    <label>giant roc egg (fert.)</label>
+    <description>Fertilized egg of a Giant Roc. Incubates into a young creature.</description>
+    <graphicData><color>(230,158,108)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_Roc</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_PlagueRaven</defName>
+    <label>plague raven egg (fert.)</label>
+    <description>Fertilized egg of a Plague Raven. Incubates into a young creature.</description>
+    <graphicData><color>(158,134,196)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_PlagueRaven</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_NullSerpent</defName>
+    <label>null serpent egg (fert.)</label>
+    <description>Fertilized egg of a Null Serpent. Incubates into a young creature.</description>
+    <graphicData><color>(186,120,230)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_NullSerpent</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="TM_AB_EggBase">
+    <defName>TM_AB_Egg_AB_UmbralDrake</defName>
+    <label>void dragonet egg (fert.)</label>
+    <description>Fertilized egg of a Void Dragonet. Incubates into a young creature.</description>
+    <graphicData><color>(186,120,230)</color></graphicData>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.0</hatcherDaystoHatch>
+        <hatcherPawn>AB_UmbralDrake</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>
