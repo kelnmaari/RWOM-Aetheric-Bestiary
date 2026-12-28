@@ -118,11 +118,16 @@ namespace TorannMagic.AethericBestiary
             if (tex != null) GUI.DrawTexture(iconBox.ContractedBy(6f), tex, ScaleMode.ScaleToFit);
 
             Text.Font = GameFont.Medium;
-            Widgets.Label(new Rect(122f, 2f, content.width - 290f, 34f), k.LabelCap);
+            Widgets.Label(new Rect(122f, 2f, content.width - 420f, 34f), k.LabelCap);
             Text.Font = GameFont.Small;
 
-            // Open in internal RWoM Wiki button
-            if (Widgets.ButtonText(new Rect(content.width - 165f, 4f, 160f, 30f), "TM_AB_OpenInWiki".Translate()))
+            // Open in internal RWoM Wiki + external Web Wiki buttons
+            string webUrl = ResolveBestiaryWebUrl();
+            var webRect = new Rect(content.width - 126f, 4f, 122f, 30f);
+            if (Widgets.ButtonText(webRect, "↗ " + "TM_AB_OpenWebWiki".Translate()))
+                Application.OpenURL(webUrl);
+            TooltipHandler.TipRegion(webRect, webUrl);
+            if (Widgets.ButtonText(new Rect(content.width - 292f, 4f, 160f, 30f), "TM_AB_OpenInWiki".Translate()))
                 OpenInWiki(k.race);
 
             Color old = GUI.color;
@@ -239,6 +244,24 @@ namespace TorannMagic.AethericBestiary
                 if (uses.Count >= 10) break;
             }
             return uses.Distinct().ToList();
+        }
+
+        private static string ResolveBestiaryWebUrl()
+        {
+            string folder = LanguageDatabase.activeLanguage?.folderName ?? "English";
+            string lang = folder switch
+            {
+                "Russian" => "ru",
+                "ChineseSimplified" => "zh",
+                "Japanese" => "ja",
+                "Portuguese" => "pt",
+                "PortugueseBrazilian" => "pt-BR",
+                "Spanish" => "es",
+                "Turkish" => "tr",
+                "Ukrainian" => "uk",
+                _ => "en"
+            };
+            return $"https://kelnmaari.github.io/RWoM-Wiki/#/{lang}/bestiary";
         }
 
         private static void OpenInWiki(ThingDef race)
