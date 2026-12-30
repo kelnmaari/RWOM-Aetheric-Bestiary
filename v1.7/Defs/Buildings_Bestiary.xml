@@ -12,7 +12,7 @@
     <pathCost>30</pathCost>
     <fillPercent>0.35</fillPercent>
     <rotatable>false</rotatable>
-    <designationCategory>TM_Magic</designationCategory>
+    <designationCategory>TM_RWoM</designationCategory>
     <graphicData>
       <texPath>Things/Building/Bestiary/TM_AB_BestiaryStand</texPath>
       <graphicClass>Graphic_Single</graphicClass>
