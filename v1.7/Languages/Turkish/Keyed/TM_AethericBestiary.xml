@@ -41,4 +41,12 @@
   <TM_AB_Encounter_Necrotic>Nekrotik yaratıklar. Bataklıklarda, soğuk harabelerde ve yeni savaş alanlarında kol gezer.</TM_AB_Encounter_Necrotic>
   <TM_AB_Encounter_Void>Hiçlik anomalileri. Mağaralardan, yaralı topraklardan ve ince perdeli yabanlardan çıkar.</TM_AB_Encounter_Void>
   <TM_AB_OpenWebWiki>Web Wiki</TM_AB_OpenWebWiki>
+  <TM_AB_FieldNotesLabel>Saha notu kaydet</TM_AB_FieldNotesLabel>
+  <TM_AB_FieldNotesDesc>Bestiary araştırmasını derler (12 sa bekleme): Zeka ve Hayvan DP verir, varsa Gizem Akademisi Arşivine kayıt ekler ve %25 saf mana kristali şansı sunar.</TM_AB_FieldNotesDesc>
+  <TM_AB_FieldNotesCooldown>Saha notları hâlâ derleniyor (12 sa bekleme).</TM_AB_FieldNotesCooldown>
+  <TM_AB_FieldNotesDone>Bestiary saha notları kaydedildi (+Zeka ve Hayvan DP).</TM_AB_FieldNotesDone>
+  <TM_AB_FieldNotesArchive>Saha notları kaydedildi ve Gizem Akademisi Arşivine +1 kayıt eklendi!</TM_AB_FieldNotesArchive>
+  <TM_AB_FieldNotesCrystal>Saha notları kaydedildi ve Saf Mana Kristali yoğunlaştırıldı!</TM_AB_FieldNotesCrystal>
+  <TM_AB_FieldNotesReady>Saha notları: HAZIR</TM_AB_FieldNotesReady>
+  <TM_AB_FieldNotesWait>Saha notları: {0} sa kaldı</TM_AB_FieldNotesWait>
 </LanguageData>

@@ -41,4 +41,12 @@
   <TM_AB_Encounter_Necrotic>死灵以太生物。游荡在沼泽、寒冷废墟与新鲜战场周围。</TM_AB_Encounter_Necrotic>
   <TM_AB_Encounter_Void>虚空异象生物。现身于洞穴、裂痕荒地与帷幕稀薄的野外。</TM_AB_Encounter_Void>
   <TM_AB_OpenWebWiki>网页维基</TM_AB_OpenWebWiki>
+  <TM_AB_FieldNotesLabel>记录野外笔记</TM_AB_FieldNotesLabel>
+  <TM_AB_FieldNotesDesc>整理兽典研究（12小时冷却）：获得智识与驯兽经验，若存在奥术学院档案柜则增加记录，并有25%概率凝结纯净魔力水晶。</TM_AB_FieldNotesDesc>
+  <TM_AB_FieldNotesCooldown>野外笔记仍在整理中（12小时冷却）。</TM_AB_FieldNotesCooldown>
+  <TM_AB_FieldNotesDone>已记录兽典野外笔记（+智识与驯兽经验）。</TM_AB_FieldNotesDone>
+  <TM_AB_FieldNotesArchive>野外笔记已记录，并为奥术学院档案柜增加了 +1 条记录！</TM_AB_FieldNotesArchive>
+  <TM_AB_FieldNotesCrystal>野外笔记已记录，并凝结了一块纯净魔力水晶！</TM_AB_FieldNotesCrystal>
+  <TM_AB_FieldNotesReady>野外笔记：就绪</TM_AB_FieldNotesReady>
+  <TM_AB_FieldNotesWait>野外笔记：冷却中（剩余 {0} 小时）</TM_AB_FieldNotesWait>
 </LanguageData>

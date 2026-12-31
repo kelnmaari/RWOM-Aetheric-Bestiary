@@ -41,4 +41,12 @@
   <TM_AB_Encounter_Necrotic>ネクロティック生物。沼地や寒冷な廃墟、新しい戦場を徘徊する。</TM_AB_Encounter_Necrotic>
   <TM_AB_Encounter_Void>虚空の異形。洞窟や荒廃地、境界の薄い荒野から現れる。</TM_AB_Encounter_Void>
   <TM_AB_OpenWebWiki>Web Wiki</TM_AB_OpenWebWiki>
+  <TM_AB_FieldNotesLabel>観察記録を残す</TM_AB_FieldNotesLabel>
+  <TM_AB_FieldNotesDesc>魔獣研究をまとめる（12時間毎）：知力・動物XPを獲得し、秘術学院の書庫があれば記録+1、さらに25%で純粋マナ結晶を生成。</TM_AB_FieldNotesDesc>
+  <TM_AB_FieldNotesCooldown>観察記録を整理中（12時間クールダウン）。</TM_AB_FieldNotesCooldown>
+  <TM_AB_FieldNotesDone>魔獣観察記録を完了（知力・動物XP獲得）。</TM_AB_FieldNotesDone>
+  <TM_AB_FieldNotesArchive>観察記録を完了し、秘術学院の書庫に記録が +1 追加された！</TM_AB_FieldNotesArchive>
+  <TM_AB_FieldNotesCrystal>観察記録を完了し、純粋マナ結晶を生成した！</TM_AB_FieldNotesCrystal>
+  <TM_AB_FieldNotesReady>観察記録：準備完了</TM_AB_FieldNotesReady>
+  <TM_AB_FieldNotesWait>観察記録：残り {0} 時間</TM_AB_FieldNotesWait>
 </LanguageData>

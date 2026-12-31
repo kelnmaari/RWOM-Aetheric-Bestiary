@@ -41,4 +41,12 @@
   <TM_AB_Encounter_Necrotic>Necrotic creatures. Haunts swamps, bogs, cold ruins, and fresh battlefields.</TM_AB_Encounter_Necrotic>
   <TM_AB_Encounter_Void>Void anomalies. Emerges from caverns, scarlands, and thin-veil wilderness.</TM_AB_Encounter_Void>
   <TM_AB_OpenWebWiki>Web Wiki</TM_AB_OpenWebWiki>
+  <TM_AB_FieldNotesLabel>Log field notes</TM_AB_FieldNotesLabel>
+  <TM_AB_FieldNotesDesc>Synthesize Bestiary research (12h cooldown): grants Intellectual &amp; Animals XP, credits an Arcane Academy Archive if present, and has a 25% chance to condense a Pure Mana Crystal.</TM_AB_FieldNotesDesc>
+  <TM_AB_FieldNotesCooldown>Field notes are still being compiled (12h cooldown).</TM_AB_FieldNotesCooldown>
+  <TM_AB_FieldNotesDone>Bestiary field notes logged (+Intellectual &amp; Animals XP).</TM_AB_FieldNotesDone>
+  <TM_AB_FieldNotesArchive>Bestiary field notes logged and added +1 entry to the Arcane Academy Archive!</TM_AB_FieldNotesArchive>
+  <TM_AB_FieldNotesCrystal>Bestiary field notes logged and condensed a Pure Mana Crystal!</TM_AB_FieldNotesCrystal>
+  <TM_AB_FieldNotesReady>Field notes: READY</TM_AB_FieldNotesReady>
+  <TM_AB_FieldNotesWait>Field notes: recharging ({0}h left)</TM_AB_FieldNotesWait>
 </LanguageData>

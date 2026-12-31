@@ -41,4 +41,12 @@
   <TM_AB_Encounter_Necrotic>Некротичні істоти. Трапляються на болотах, у холодних пустках і на полях битв.</TM_AB_Encounter_Necrotic>
   <TM_AB_Encounter_Void>Аномалії порожнечі. З'являються в печерах, випалених землях і на межі завіси.</TM_AB_Encounter_Void>
   <TM_AB_OpenWebWiki>Веб-вікі</TM_AB_OpenWebWiki>
+  <TM_AB_FieldNotesLabel>Записати спостереження</TM_AB_FieldNotesLabel>
+  <TM_AB_FieldNotesDesc>Узагальнити записи бестіарію (перезарядка 12 год): дає досвід Інтелекту та Тварин, додає запис до Архіву Таємної Академії (якщо є) і дає 25% шанс на кристал Чистої мани.</TM_AB_FieldNotesDesc>
+  <TM_AB_FieldNotesCooldown>Спостереження ще обробляються (перезарядка 12 год).</TM_AB_FieldNotesCooldown>
+  <TM_AB_FieldNotesDone>Спостереження бестіарію записано (+досвід Інтелекту та Тварин).</TM_AB_FieldNotesDone>
+  <TM_AB_FieldNotesArchive>Спостереження бестіарію записано і додано +1 запис до Архіву Таємної Академії!</TM_AB_FieldNotesArchive>
+  <TM_AB_FieldNotesCrystal>Спостереження бестіарію записано — сконденсовано кристал Чистої мани!</TM_AB_FieldNotesCrystal>
+  <TM_AB_FieldNotesReady>Запис спостережень: ГОТОВО</TM_AB_FieldNotesReady>
+  <TM_AB_FieldNotesWait>Запис спостережень: через {0} год</TM_AB_FieldNotesWait>
 </LanguageData>

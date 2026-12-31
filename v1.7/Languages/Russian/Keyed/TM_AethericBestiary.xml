@@ -41,4 +41,12 @@
   <TM_AB_Encounter_Necrotic>Некротические твари. Встречаются на болотах, в холодных пустошах и на полях битв.</TM_AB_Encounter_Necrotic>
   <TM_AB_Encounter_Void>Аномалии пустоты. Появляются в пещерах, выжженных землях и на границе завесы.</TM_AB_Encounter_Void>
   <TM_AB_OpenWebWiki>Веб-вики</TM_AB_OpenWebWiki>
+  <TM_AB_FieldNotesLabel>Записать наблюдения</TM_AB_FieldNotesLabel>
+  <TM_AB_FieldNotesDesc>Обобщить записи бестиария (перезарядка 12 ч): даёт опыт Интеллекта и Животных, добавляет запись в Архив Тайной Академии (если есть) и даёт 25% шанс на кристалл Чистой маны.</TM_AB_FieldNotesDesc>
+  <TM_AB_FieldNotesCooldown>Наблюдения ещё обрабатываются (перезарядка 12 ч).</TM_AB_FieldNotesCooldown>
+  <TM_AB_FieldNotesDone>Наблюдения бестиария записаны (+опыт Интеллекта и Животных).</TM_AB_FieldNotesDone>
+  <TM_AB_FieldNotesArchive>Наблюдения бестиария записаны и добавили +1 запись в Архив Тайной Академии!</TM_AB_FieldNotesArchive>
+  <TM_AB_FieldNotesCrystal>Наблюдения бестиария записаны — сконденсирован кристалл Чистой маны!</TM_AB_FieldNotesCrystal>
+  <TM_AB_FieldNotesReady>Запись наблюдений: ГОТОВО</TM_AB_FieldNotesReady>
+  <TM_AB_FieldNotesWait>Запись наблюдений: через {0} ч</TM_AB_FieldNotesWait>
 </LanguageData>

@@ -41,4 +41,12 @@
   <TM_AB_Encounter_Necrotic>Criaturas necróticas. Rondan pantanos, ruinas frías y campos de batalla recientes.</TM_AB_Encounter_Necrotic>
   <TM_AB_Encounter_Void>Anomalías del Vacío. Emergen en cavernas, tierras arrasadas y páramos de velo fino.</TM_AB_Encounter_Void>
   <TM_AB_OpenWebWiki>Wiki Web</TM_AB_OpenWebWiki>
+  <TM_AB_FieldNotesLabel>Registrar notas</TM_AB_FieldNotesLabel>
+  <TM_AB_FieldNotesDesc>Sintetiza el bestiario (12h de recarga): otorga XP de Intelecto y Animales, suma una entrada al Archivo de la Academia si existe y 25% de un cristal puro.</TM_AB_FieldNotesDesc>
+  <TM_AB_FieldNotesCooldown>Las notas aún se están compilando (12h de recarga).</TM_AB_FieldNotesCooldown>
+  <TM_AB_FieldNotesDone>Notas de campo registradas (+XP de Intelecto y Animales).</TM_AB_FieldNotesDone>
+  <TM_AB_FieldNotesArchive>¡Notas registradas y +1 entrada añadida al Archivo de la Academia!</TM_AB_FieldNotesArchive>
+  <TM_AB_FieldNotesCrystal>¡Notas registradas y un Cristal de Maná Puro condensado!</TM_AB_FieldNotesCrystal>
+  <TM_AB_FieldNotesReady>Notas de campo: LISTAS</TM_AB_FieldNotesReady>
+  <TM_AB_FieldNotesWait>Notas de campo: {0}h restantes</TM_AB_FieldNotesWait>
 </LanguageData>
